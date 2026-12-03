@@ -4,13 +4,21 @@
 import { more, fill } from "../i18n/more";
 import { isoDate, longDate } from "../i18n/fmt";
 import { hrefOf, isPolitics, type ArticleEntry } from "../articles/lib";
-interface Props { entries: ArticleEntry[]; lang: string; showCategory?: boolean }
-const { entries, lang, showCategory = true } = Astro.props;
+interface Props {
+  entries: ArticleEntry[];
+  lang: string;
+  showCategory?: boolean;
+  /** Leave the canton out of a politics card's label (the section heading names it). */
+  hidePlace?: boolean;
+}
+const { entries, lang, showCategory = true, hidePlace = false } = Astro.props;
 const m = more(lang).articles;
 const pm = more(lang).politics;
 const label = (e: ArticleEntry) =>
   isPolitics(e)
-    ? `${pm.kinds[e.data.kind as "roundup" | "vote" | "whoswho"]} · ${pm.cantons[e.data.canton as string] ?? (e.data.canton as string).toUpperCase()}`
+    ? hidePlace
+      ? pm.kinds[e.data.kind as "roundup" | "vote" | "whoswho"]
+      : `${pm.kinds[e.data.kind as "roundup" | "vote" | "whoswho"]} · ${pm.cantons[e.data.canton as string] ?? (e.data.canton as string).toUpperCase()}`
     : e.data.kind === "canton" && e.data.canton
       ? `${m.cantonLabel} ${e.data.canton.toUpperCase()}`
       : m.categories[e.data.category as keyof typeof m.categories];

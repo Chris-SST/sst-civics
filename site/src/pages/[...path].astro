@@ -14,8 +14,7 @@ import { ui } from "../i18n/ui";
 import { more, fill } from "../i18n/more";
 import { plainText, isoDate, longDate } from "../i18n/fmt";
 import { glossaryFor } from "../glossary.mjs";
-import { CATEGORIES } from "../articles/source.mjs";
-import { allArticles, forLang, politicsFor, politicsCantons, hrefOf } from "../articles/lib";
+import { allArticles, forLang, politicsFor, politicsCantons, hrefOf, withoutPolitics, latestRoundup } from "../articles/lib";
 import Base from "../layouts/Base.astro";
 import Guide from "../layouts/Guide.astro";
 import GuideCta from "../components/GuideCta.astro";
@@ -133,7 +132,9 @@ const glossaryLd =
         })),
       }
     : null;
-const articleList = kind === "articles" ? forLang(articlesAll, lang).filter((e) => e.data.kind === "article") : [];
+// One list, newest first: with only a few articles, a heading per category leaves one card under
+// each. The card label names the topic or the canton.
+const articleList = kind === "articles" ? withoutPolitics(forLang(articlesAll, lang)) : [];
 const cantonList =
   kind === "cantons"
     ? forLang(articlesAll, lang)
@@ -148,6 +149,24 @@ const pm = mo.politics;
 const hasPolitics = articlesAll.some((e) => e.data.category === "politics");
 const coveredCantons = politicsCantons(articlesAll);
 const cantonLabel = (c: string) => pm.cantons[c] ?? c.toUpperCase();
+// Overview: each area with its newest pages. A canton shows its latest round-up, who's who and the
+// next votes; Switzerland (federal votes) shows the coming votes, else the latest ones. Cantons
+// come first, the federal votes last.
+const OVERVIEW_CARDS = 4;
+const nowIso = new Date().toISOString().slice(0, 10);
+const overviewAreas =
+  kind === "politics"
+    ? [...coveredCantons.filter((c) => c !== "ch"), ...coveredCantons.filter((c) => c === "ch")].map((c) => {
+        const all = politicsFor(articlesAll, lang, c);
+        const votes = all.filter((e) => e.data.kind === "vote");
+        const coming = votes.filter((e) => e.data.vote_date && isoDate(e.data.vote_date) >= nowIso).sort((a, b) => a.data.vote_date!.getTime() - b.data.vote_date!.getTime());
+        const PAST_ON_OVERVIEW = 2;
+        const latestVotes = coming.length > 0 ? coming : votes.sort((a, b) => (b.data.vote_date?.getTime() ?? 0) - (a.data.vote_date?.getTime() ?? 0)).slice(0, PAST_ON_OVERVIEW);
+        const roundup = latestRoundup(articlesAll, lang, c);
+        const pages = [roundup, ...all.filter((e) => e.data.kind === "whoswho"), ...latestVotes].filter((e): e is NonNullable<typeof e> => !!e);
+        return { canton: c, pages: pages.slice(0, OVERVIEW_CARDS) };
+      })
+    : [];
 const cantonPages = kind === "politics-canton" && canton ? politicsFor(articlesAll, lang, canton) : [];
 const todayIso = new Date().toISOString().slice(0, 10);
 const whoswhoPages = cantonPages.filter((e) => e.data.kind === "whoswho");
@@ -296,17 +315,11 @@ const eligHrefs = Object.fromEntries(
       {!hasArticles && (
         <p>{mo.articles.soon} <a href={resolveHref(index, "overview", lang) ?? pathFor(lang, "home")}>{t.cards.overview.title}</a></p>
       )}
-      {CATEGORIES.map((c) => {
-        const rows = articleList.filter((e) => e.data.category === c);
-        return rows.length > 0 && (
-          <section class="art-group" aria-labelledby={`cat-${c}`}>
-            <h2 id={`cat-${c}`}>{mo.articles.categories[c as keyof typeof mo.articles.categories]}</h2>
-            <ArticleList entries={rows} lang={lang} showCategory={false} />
-          </section>
-        );
-      })}
-      {hasCantons && <p class="art-index-link"><a href={pathFor(lang, "cantons")}>{mo.articles.toCantons} →</a></p>}
-      <p class="muted"><a href={`${pathFor(lang, "articles")}rss.xml`} type="application/rss+xml">{mo.articles.rss}</a></p>
+      {articleList.length > 0 && <ArticleList entries={articleList} lang={lang} />}
+      <p class="idx-foot">
+        {hasCantons && <a href={pathFor(lang, "cantons")}>{mo.articles.toCantons}</a>}
+        <a href={`${pathFor(lang, "articles")}rss.xml`} type="application/rss+xml">{mo.articles.rss}</a>
+      </p>
       <GuideCta lang={lang} />
     </div>
   </Base>
@@ -333,13 +346,15 @@ const eligHrefs = Object.fromEntries(
       {!hasPolitics && (
         <p>{pm.soon} <a href={resolveHref(index, "overview", lang) ?? pathFor(lang, "home")}>{t.cards.overview.title}</a></p>
       )}
-      {hasPolitics && (
-        <ul class="art-links">
-          {coveredCantons.map((c) => <li><a href={politicsPath(lang, c)}>{cantonLabel(c)}</a></li>)}
-        </ul>
-      )}
+      {overviewAreas.map((a) => (
+        <section class="art-group" aria-labelledby={`pol-${a.canton}`}>
+          <h2 id={`pol-${a.canton}`}>{cantonLabel(a.canton)}</h2>
+          <ArticleList entries={a.pages} lang={lang} hidePlace />
+          <p class="idx-more"><a href={politicsPath(lang, a.canton)}>{fill(pm.toCanton, { canton: cantonLabel(a.canton) })} →</a></p>
+        </section>
+      ))}
       <p class="pol-neutral">{pm.neutral}</p>
-      <p class="muted"><a href={`${pathFor(lang, "articles")}rss.xml`} type="application/rss+xml">{mo.articles.rss}</a></p>
+      <p class="idx-foot"><a href={`${pathFor(lang, "articles")}rss.xml`} type="application/rss+xml">{mo.articles.rss}</a></p>
       <GuideCta lang={lang} />
     </div>
   </Base>

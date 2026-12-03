@@ -531,8 +531,15 @@ a.art-card:hover { box-shadow: var(--shadow-lift); color: var(--text); }
 .art-section { margin-top: 32px; }
 .art-section h2 { margin-bottom: 12px; }
 .art-links { margin: 0; padding-inline-start: 20px; }
-.art-group { margin-top: 32px; }
+.art-group { margin-top: 8px; }
 .art-group h2 { margin-bottom: 12px; }
+.idx-more { margin: 12px 0 0; font-weight: 700; }
+.idx-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 12px; }
+.idx-head h2 { margin: 0; }
+.idx-head a { font-weight: 700; }
+.idx-foot { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; font-size: var(--fs-caption); font-weight: 700; }
+.page.stack > p:has(+ .art-list) { margin-bottom: 0; }
+@media (max-width: 600px) { .page.stack { gap: var(--space-4); } .art-card { padding: 16px; } .art-card h3 { font-size: 18px; line-height: 24px; } }
 .art-index-link { margin: 0; font-weight: 700; }
 .art-politics-link { margin: 16px 0 0; font-weight: 700; }
 /* Politics pages: neutral, no party colours. */
