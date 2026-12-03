@@ -156,15 +156,17 @@ def _parse_time(value: Any) -> datetime | None:
 def read_build_status(path: Path, requested_at: datetime) -> BuildResult:
     """Whether the builder has finished a build that includes the files written for the
     request at `requested_at`: a status that is not `building`, has `finished_at`, and whose
-    copied `requested_at` is the same as or later than ours. Anything else is "not yet"."""
+    copied `requested_at` or `started_at` is the same as or later than ours. Anything else is
+    "not yet". `started_at` counts because the builder reads the files when it starts: when
+    several pages publish at once, the request file can end up with an earlier page's time."""
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return BuildResult(done=False)
     if not isinstance(data, dict) or data.get("building") or not data.get("finished_at"):
         return BuildResult(done=False)
-    theirs = _parse_time(data.get("requested_at"))
-    if theirs is None or theirs < requested_at:
+    times = [t for t in (_parse_time(data.get(k)) for k in ("requested_at", "started_at")) if t]
+    if not times or max(times) < requested_at:
         return BuildResult(done=False)
     error = data.get("error")
     return BuildResult(

@@ -15,7 +15,7 @@ sources:
   - title: "DFAE, aboutswitzerland: Criação cultural na Suíça (em alemão)"
     url: https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
   - title: "DFAE, aboutswitzerland: Desporto e tempos livres (em alemão)"
-    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   - title: "DFAE: A Suíça e a ONU (em alemão)"
     url: https://www.eda.admin.ch/de/uno
   - title: "DFAE, aboutswitzerland: Sechseläuten, a grande festa da primavera de Zurique (em alemão)"

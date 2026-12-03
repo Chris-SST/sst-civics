@@ -7,9 +7,9 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Olağan vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: İsviçre vatandaşlığı hakkında sık sorulan sorular (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "Zürih Kantonu: Vatandaşlığa alınma (kendi kendine değerlendirme; Almanca)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung.html
 draft: false

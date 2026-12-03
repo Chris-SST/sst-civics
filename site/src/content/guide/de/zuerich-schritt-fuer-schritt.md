@@ -19,7 +19,7 @@ sources:
   - title: "Kanton Zürich: Neue Studie, so bürgern die Zürcher Gemeinden ein (Dezember 2025)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Ordentliche Einbürgerung"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Kanton Zürich: Handbuch Einbürgerungen, Abschnitte 3.4.1 und 3.4.2 (PDF)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false

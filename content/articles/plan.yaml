@@ -62,15 +62,15 @@
     Canton of Bern residence page]
   sources:
   - title: 'SEM: Married to a Swiss citizen - facilitated naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), consolidated version of 1 September 2023 (German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-html-1.html
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Handbuch Bürgerrecht, chapter 4 - Facilitated naturalisation, residence in Switzerland (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap4.pdf.download.pdf/hb-bueg20-kap4.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/l2fg4Mebqo55/hb-bueg20-kap4.pdf
   - title: 'SEM: Frequently asked questions on Swiss citizenship (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: 'Canton of Bern: Residence requirements (German)'
     url: https://www.einbuergerung.sid.be.ch/de/start/einbuergerung/ordentliche-einbuergerung/aufenthalt.html
   related:
@@ -144,8 +144,13 @@
     url: https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/merkblatt.pdf
   - title: 'Canton of Aargau: Handbook for ordinary naturalisation procedures (PDF, German)'
     url: https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/handbuch-ordentliche-einbuergerungen/handbuch.pdf
+    find:
+    - besteht aus 45 Fragen
+    - wenn 34 Fragen
+    - In der Regel offene Abstimmung
+    - Der Test ist bestanden
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), consolidated version of 1 September 2023 (German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-html-1.html
   related:
@@ -168,10 +173,12 @@
     per country, stating ONLY what that country''s own government source says, with the source named in the text
     and the date of the source. Switzerland does not require you to give up your nationality; whether your home
     country removes it is for that country''s law, and Swiss authorities cannot tell you. Countries covered (those
-    with a readable official source): Germany, Austria, France, Italy, Spain, Portugal, Turkey, Serbia, Kosovo.
+    with a readable official source): Germany, Austria, France, Italy, Spain, Portugal, Turkey, Serbia, Kosovo,
+    the United Kingdom and the United States.
     NOT covered: North Macedonia (no official page found that could be read), so say ''ask the embassy in Bern''.
-    The article MUST say at the top that rules change, give the ''checked on'' date, and tell readers to confirm
-    with their embassy or consulate before applying; never write ''you will keep your passport'', write ''the source
+    The article MUST say near the top that rules change
+    and give the ''checked on'' date; the advice to ask the embassy or consulate belongs in the practical steps, not in
+    the summary or the opening; never write ''you will keep your passport'', write ''the source
     says''. Do not give legal advice on military service beyond the one SEM sentence. Do not repeat the overview
     page. Note on sources: the Kosovo text is the 2013 law as enacted (a copy hosted on GLOBALCIT); a new draft
     law was before the Kosovo government in 2026, so flag it as possibly outdated. The Portuguese text is the consolidated
@@ -182,6 +189,7 @@
   - Germany and Austria
   - France, Italy, Spain and Portugal
   - Turkey, Serbia and Kosovo
+  - United Kingdom and United States
   - 'Other nationalities: how to ask your embassy or consulate'
   - Practical steps before you file
   must_cover:
@@ -223,9 +231,13 @@
   - 'Kosovo: Art. 3 of Law 04/L-215 says a Kosovo citizen may also hold the citizenship of one or more other states,
     and acquiring or holding another citizenship does not cause loss of Kosovo citizenship (text as enacted in 2013;
     check for newer law) [Law 04/L-215, art. 3]'
+  - 'United Kingdom: dual citizenship is allowed; a British citizen can apply for foreign citizenship and keep British
+    citizenship, and does not need to apply for dual citizenship [GOV.UK, Dual citizenship page]'
+  - 'United States: a U.S. citizen may naturalise in another country without risking their U.S. citizenship, and must
+    use a U.S. passport to enter and leave the United States [USA.gov, dual citizenship page, last updated 17 March 2026]'
   sources:
   - title: 'SEM: Dual citizens (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/doppelbuerger.html
+    url: https://www.sem.admin.ch/de/doppelbuerger
   - title: 'Germany, Federal Office of Administration: Modernisation of nationality law in force (German)'
     url: https://www.bva.bund.de/DE/Services/Buerger/Ausweis-Dokumente-Recht/Staatsangehoerigkeit/_documents/Meldung/Meldung_Gesetzesaenderung_2024.html
   - title: 'Germany, Federal Office of Administration: Retention procedure abolished (German)'
@@ -248,6 +260,10 @@
     url: https://www.mfa.gov.rs/en/citizens/services/citizenship
   - title: 'Kosovo: Law No. 04/L-215 on Citizenship of Kosovo, as enacted (English PDF, copy on GLOBALCIT)'
     url: https://data.globalcit.eu/NationalDB/docs/KOS%20Law%2004_L_215_as%20enacted_ENGLISH.pdf
+  - title: 'United Kingdom, GOV.UK: Dual citizenship (English)'
+    url: https://www.gov.uk/dual-citizenship
+  - title: 'United States, USA.gov: How to get dual citizenship or nationality (English)'
+    url: https://www.usa.gov/dual-citizenship
   related:
   - overview
   - faq
@@ -313,11 +329,19 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Handbuch Bürgerrecht, chapter 3 - Ordinary naturalisation (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap3.pdf.download.pdf/hb-bueg20-kap3.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/SnQ10LzoHfe8/hb-bueg20-kap3.pdf
+    find:
+    - unter einer falschen Identität
+    - Touristenvisum
+    - Berechnung der Aufenthaltsdauer
+    - Entscheid über die or
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: 'Canton of Zurich: Naturalisation handbook from 1 July 2023 (PDF, German)'
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
+    find:
+    - 3.4.1 Aufenthaltsfrist KBüG
+    - Die Doppelzählung gemäss
   - title: 'Canton of Aargau: Leaflet on the ordinary naturalisation procedure, version 17 December 2024 (PDF, German)'
     url: https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/merkblatt.pdf
   - title: 'Canton of Bern: Residence requirements (German)'
@@ -405,7 +429,7 @@
   - title: 'Municipality of Konolfingen (BE): Information on ordinary naturalisation, June 2026 (PDF, German)'
     url: https://www.konolfingen.ch/files/Verwaltung/ES/Info-ordentliche-Einbuergerung-Version-Juni-2026.pdf
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   related:
   - overview
   - calculator
@@ -549,15 +573,15 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Handbuch Bürgerrecht, chapter 3 - Ordinary naturalisation (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap3.pdf.download.pdf/hb-bueg20-kap3.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/SnQ10LzoHfe8/hb-bueg20-kap3.pdf
   - title: 'SEM: Frequently asked questions on Swiss citizenship (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: 'Canton of Basel-Stadt: Step by step - the way to ordinary naturalisation (German)'
     url: https://www.bs.ch/themen/persoenliches-und-wohnen/einbuergerungen/schritt-fuer-schritt-der-weg-zur-ordentlichen-einbuergerung-0
   - title: 'Canton of Aargau: Handbook for ordinary naturalisation procedures (PDF, German)'
     url: https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/handbuch-ordentliche-einbuergerungen/handbuch.pdf
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   related:
   - overview
   - fees
@@ -637,7 +661,7 @@
   - title: 'Bürgergemeinde Riehen: Naturalisation in Riehen (German)'
     url: https://www.buergergemeinde-riehen.ch/einbuergerung.html
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   related:
@@ -787,7 +811,7 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Handbuch Bürgerrecht, chapter 3 - Ordinary naturalisation (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap3.pdf.download.pdf/hb-bueg20-kap3.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/SnQ10LzoHfe8/hb-bueg20-kap3.pdf
   - title: 'Canton of Zurich: Naturalisation handbook from 1 July 2023 (PDF, German)'
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
   - title: 'Canton of Aargau: Leaflet on the ordinary naturalisation procedure, version 17 December 2024 (PDF, German)'
@@ -795,7 +819,7 @@
   - title: 'Canton of Bern: Ordinary naturalisation - how to apply (German)'
     url: https://www.einbuergerung.sid.be.ch/de/start/einbuergerung/ordentliche-einbuergerung/gesuch-stellen.html
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   related:
   - overview
   - fees
@@ -865,11 +889,11 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: List of recognised language certificates, edition 1 October 2026 (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
   - title: 'SEM: FAQ on the list of recognised language certificates (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/faq-anerkannte-sprachzertifikate.pdf.download.pdf/faq-anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/9AAGvbCU9Ot2/faq-anerkannte-sprachzertifikate.pdf
   - title: 'SEM: Language requirements (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
+    url: https://www.sem.admin.ch/de/sprachanforderungen
   - title: 'fide: The fide test (German)'
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: 'Canton of Zurich: Cantonal German test for naturalisation (German)'
@@ -956,7 +980,7 @@
   - title: 'City of Lucerne: Leaflet on acquiring Swiss citizenship, November 2026 (PDF, German)'
     url: https://www.stadtluzern.ch/_docn/7323733/Schweizer_B%C3%BCrgerrecht_Merkblatt.pdf
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), consolidated version of 1 September 2023 (German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-html-1.html
   related:
@@ -1103,7 +1127,7 @@
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), consolidated version of 1 September 2023 (German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-html-1.html
   - title: 'SEM: Dual citizens (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/doppelbuerger.html
+    url: https://www.sem.admin.ch/de/doppelbuerger
   - title: 'Canton of St Gallen (hallo.sg.ch): Participating and naturalisation, 16 December 2024 (PDF, German)'
     url: https://www.hallo.sg.ch/de/zusammenleben/leben-in-st-gallen/mitbestimmen-einbuergerung/_jcr_content/pdfonthefly.ocFile/mitbestimmen-einbuergerung-de.pdf
   - title: 'Canton of Bern: Ordinary naturalisation - how to apply (German)'
@@ -1182,7 +1206,7 @@
   - title: 'Canton of St Gallen (hallo.sg.ch): Participating and naturalisation, 16 December 2024 (PDF, German)'
     url: https://www.hallo.sg.ch/de/zusammenleben/leben-in-st-gallen/mitbestimmen-einbuergerung/_jcr_content/pdfonthefly.ocFile/mitbestimmen-einbuergerung-de.pdf
   - title: 'SEM: Ordinary naturalisation (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), consolidated version of 1 September 2023 (German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/de/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-de-html-1.html
   related:
@@ -1256,10 +1280,10 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Third generation of foreign nationals (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: 'SEM: Handbuch Bürgerrecht, chapter 6 - Other facilitated naturalisations incl. third generation (PDF,
       German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap6.pdf.download.pdf/hb-bueg20-kap6.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/pqTaItugeFp1/hb-bueg20-kap6.pdf
   - title: 'Fedlex: Citizenship Act (BüG, SR 141.0), English version of 1 September 2023'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/en/html/fedlex-data-admin-ch-eli-cc-2016-404-20230901-en-html-1.html
   related:
@@ -1327,11 +1351,11 @@
   - title: 'Fedlex: Citizenship Ordinance (BüV, SR 141.01), consolidated version of 1 August 2026 (PDF, German)'
     url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20260801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20260801-de-pdf-a.pdf
   - title: 'SEM: Handbuch Bürgerrecht, chapter 3 - Ordinary naturalisation (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/buergerrecht/hb-bueg20-kap3.pdf.download.pdf/hb-bueg20-kap3.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/SnQ10LzoHfe8/hb-bueg20-kap3.pdf
   - title: 'SEM: Frequently asked questions on Swiss citizenship (German)'
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: 'SEM: FAQ on the list of recognised language certificates (PDF, German)'
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/faq-anerkannte-sprachzertifikate.pdf.download.pdf/faq-anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/9AAGvbCU9Ot2/faq-anerkannte-sprachzertifikate.pdf
   - title: 'Canton of Aargau: Leaflet on the ordinary naturalisation procedure, version 17 December 2024 (PDF, German)'
     url: https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/merkblatt.pdf
   - title: 'Canton of Basel-Stadt: Step by step - the way to ordinary naturalisation (German)'

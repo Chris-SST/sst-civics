@@ -120,7 +120,7 @@ const articles = defineCollection({
         // Articles and canton guides keep their original ranges.
         if (d.category === "politics") bad("category", "category politics is only for the kinds roundup, vote and whoswho");
         if (d.summary.length > 5) bad("summary", "an article summary has 3-5 items");
-        if (d.sources.length < 2 || d.sources.length > 12) bad("sources", "an article has 2-12 sources");
+        if (d.sources.length < 2 || d.sources.length > 14) bad("sources", "an article has 2-14 sources");
         if (d.faq.length < 3) bad("faq", "an article has 3-5 questions");
         for (const f of ["period_start", "period_end", "vote_date", "vote_level", "result"] as const) {
           if (d[f] !== undefined) bad(f, `${f} is only for politics pages`);

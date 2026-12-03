@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM : Naturalisation ordinaire (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM : Questions fréquentes sur la nationalité suisse (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM : Devenir Suisse (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM : Naturalisation facilitée des conjoints (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM : Naturalisation facilitée de la troisième génération (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Canton de Zurich : Naturalisation ordinaire (en allemand)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Certains groupes peuvent recourir à une procédure plus simple, qui passe direc
 - **Les conjoints de citoyens suisses** peuvent être naturalisés de manière facilitée à certaines conditions. Ceux qui vivent en Suisse doivent avoir cinq ans de séjour au total et trois ans de mariage.
 - **La troisième génération d'étrangers** peut déposer une demande si elle est née en Suisse, y a fréquenté l'école pendant au moins cinq ans et dépose la demande avant son 25e anniversaire. D'autres conditions concernent les parents et les grands-parents.
 
-Les conditions complètes et les émoluments figurent sur les pages du SEM (en allemand) : [conjoints](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) et [troisième génération](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+Les conditions complètes et les émoluments figurent sur les pages du SEM (en allemand) : [conjoints](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) et [troisième génération](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## À qui s'adresser
 

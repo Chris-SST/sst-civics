@@ -15,7 +15,7 @@ sources:
   - title: "FDFA, aboutswitzerland: Cultural creation in Switzerland (German)"
     url: https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
   - title: "FDFA, aboutswitzerland: Sport and leisure (German)"
-    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   - title: "FDFA: Switzerland and the UN (German)"
     url: https://www.eda.admin.ch/de/uno
   - title: "FDFA, aboutswitzerland: Sechseläuten, Zurich's spring festival (German)"

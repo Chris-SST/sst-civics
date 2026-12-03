@@ -15,7 +15,7 @@ sources:
   - title: "DFAE, aboutswitzerland: Krijimtaria kulturore në Zvicër (gjermanisht)"
     url: https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
   - title: "DFAE, aboutswitzerland: Sporti dhe koha e lirë (gjermanisht)"
-    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   - title: "DFAE: Zvicra dhe OKB-ja (gjermanisht)"
     url: https://www.eda.admin.ch/de/uno
   - title: "DFAE, aboutswitzerland: Sechseläuten, festa pranverore e Cyrihut (gjermanisht)"

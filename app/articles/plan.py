@@ -37,6 +37,9 @@ class PlanSource(BaseModel):
     model_config = ConfigDict(extra="forbid")
     title: str = Field(min_length=3, max_length=200)
     url: str
+    # Phrases in the source's own language that mark the passages the article needs; only
+    # used for pages too long to send whole.
+    find: list[str] = Field(default_factory=list, max_length=12)
 
     @field_validator("url")
     @classmethod
@@ -56,7 +59,7 @@ class PlanEntry(BaseModel):
     brief: str = Field(min_length=10)
     outline: list[str] = Field(default_factory=list)
     must_cover: list[str] = Field(default_factory=list)
-    sources: list[PlanSource] = Field(min_length=2, max_length=12)
+    sources: list[PlanSource] = Field(min_length=2, max_length=14)
     related: list[str] = Field(default_factory=list, max_length=4)
     links_to: list[str] = Field(default_factory=list)
     canton: str | None = None
@@ -164,6 +167,20 @@ def load_plan(path: Path) -> tuple[list[PlanEntry], list[str]]:
 
 def new_nonce() -> str:
     return secrets.token_hex(16)
+
+
+async def replan(db: AsyncSession, row: Article, path: Path | None = None) -> bool:
+    """Give an article that is past `planned` its current plan entry and forget the sources
+    read earlier, so that the next production reads them again. `publish_at` stays. The text
+    and the owner's suggestions stay too. False when the plan has no valid entry for it."""
+    entries, _ = load_plan(path or plan_path())
+    entry = next((e for e in entries if e.key == row.key), None)
+    if entry is None:
+        return False
+    row.plan = entry.snapshot()
+    row.sources_read = []
+    await db.commit()
+    return True
 
 
 async def import_plan(db: AsyncSession, path: Path | None = None) -> ImportReport:

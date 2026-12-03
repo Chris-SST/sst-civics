@@ -7,9 +7,9 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Naturalização ordinária (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Perguntas frequentes sobre a nacionalidade suíça (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "Cantão de Zurique: Naturalização (autoavaliação; em alemão)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung.html
 draft: false

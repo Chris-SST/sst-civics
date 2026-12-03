@@ -7,11 +7,11 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Sprache (Liste der anerkannten Sprachzertifikate)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
+    url: https://www.sem.admin.ch/de/sprachanforderungen
   - title: "SEM: Liste der anerkannten Sprachzertifikate (PDF)"
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
   - title: "SEM: Häufige Fragen zum Schweizer Bürgerrecht"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: Der fide-Test"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "fide: Das fide-Dossier"

@@ -11,9 +11,9 @@ sources:
   - title: "Kantoni i Cyrihut: Studim i ri mbi mënyrën si natyralizojnë komunat e Cyrihut (dhjetor 2025; gjermanisht)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Natyralizimi i zakonshëm (gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Pyetje të shpeshta mbi shtetësinë zvicerane (gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: Testi fide (gjermanisht)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "Kantoni i Cyrihut: Testi i njohurive (gjermanisht)"

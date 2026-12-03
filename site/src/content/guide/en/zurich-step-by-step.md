@@ -19,7 +19,7 @@ sources:
   - title: "Canton of Zurich: New study on how Zurich communes naturalise (December 2025; German)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Ordinary naturalisation (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Canton of Zurich: Handbook on naturalisation, sections 3.4.1 and 3.4.2 (PDF; German)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false

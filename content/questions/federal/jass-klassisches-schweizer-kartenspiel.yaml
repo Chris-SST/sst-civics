@@ -17,7 +17,7 @@ sources:
   checked: &id001 2026-11-02
 - url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/gkt/broschuere_einbuergerung_grundkenntnistest.pdf
   checked: *id001
-- url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+- url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   checked: 2026-11-02
 glossary:
 - Jass

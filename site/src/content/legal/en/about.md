@@ -20,7 +20,7 @@ Our pages explain the procedure and help you prepare. They are not legal advice:
 
 ## How to reach the authorities
 
-- Federal information on Swiss citizenship: [State Secretariat for Migration (SEM)](https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden.html)
+- Federal information on Swiss citizenship: [State Secretariat for Migration (SEM)](https://www.sem.admin.ch/en/how-do-i-become-a-swiss-citizen)
 - Canton of Zurich: [Gemeindeamt, naturalisation](https://www.zh.ch/de/migration-integration/einbuergerung.html)
 - Your own commune's citizenship office handles your application; look up its contact on its website.
 

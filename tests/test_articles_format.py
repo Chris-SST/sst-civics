@@ -280,6 +280,10 @@ def test_build_request_and_status(tmp_path):
     older = (now - timedelta(minutes=1)).isoformat()
     write(ok=True, requested_at=older, finished_at=older)
     assert not files.read_build_status(status, now).done  # an earlier build
+    started = (now + timedelta(seconds=10)).isoformat()
+    write(ok=True, requested_at=older, started_at=started, finished_at=started, release="r6")
+    r = files.read_build_status(status, now)  # another page's request, but started after ours
+    assert r.done and r.ok and r.release == "r6"
     write(ok=True, requested_at=requested, finished_at=requested, release="r7", error=None)
     r = files.read_build_status(status, now)
     assert r.done and r.ok and r.release == "r7"

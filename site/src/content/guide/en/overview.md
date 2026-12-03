@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Ordinary naturalisation (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Frequently asked questions on Swiss citizenship (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM: Becoming Swiss (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM: Simplified naturalisation for spouses (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM: Simplified naturalisation for the third generation (German)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Canton of Zurich: Ordinary naturalisation (German)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Some groups can use a simpler procedure that runs directly through the Confedera
 - **Spouses of Swiss citizens** can be naturalised in a simplified way under certain conditions. Those living in Switzerland need five years of residence in total and three years of marriage.
 - **The third generation of foreign nationals** can apply if they were born in Switzerland, went to school here for at least five years, and apply before their 25th birthday. Further conditions concern parents and grandparents.
 
-The full conditions and fees are on the SEM pages (in German): [spouses](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) and [third generation](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+The full conditions and fees are on the SEM pages (in German): [spouses](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) and [third generation](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## Who to ask
 

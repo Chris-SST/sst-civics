@@ -7,9 +7,9 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Natyralizimi i zakonshëm (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Pyetje të shpeshta mbi shtetësinë zvicerane (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "Kantoni i Cyrihut: Natyralizimi (vetëvlerësim; në gjermanisht)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung.html
 draft: false

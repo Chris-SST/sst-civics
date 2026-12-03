@@ -2,7 +2,7 @@
 
     python -m scripts.articles list
     python -m scripts.articles import-plan
-    python -m scripts.articles produce <key> [--force]
+    python -m scripts.articles produce <key> [--force [--replan]]
     python -m scripts.articles propose <key>
     python -m scripts.articles publish <key>
     python -m scripts.articles hold <key>
@@ -29,9 +29,17 @@ from sqlalchemy import select
 
 from app.articles import dryrun, files, plan, workflow
 from app.articles.constants import KINDS
+from app.articles.plan import replan
 from app.articles.validate import validate_article
 from app.db import SessionLocal, utcnow
-from app.models import ART_APPROVED, ART_HELD, ART_PUBLISHED, Article
+from app.models import (
+    ART_APPROVED,
+    ART_HELD,
+    ART_PRODUCING,
+    ART_PUBLISHED,
+    ART_PUBLISHING,
+    Article,
+)
 
 
 def say(text: str) -> None:
@@ -103,6 +111,16 @@ async def cmd_produce(db, args) -> int:
         for p in problems:
             say(f"  - {p}")
         return 1 if problems else 0
+    if args.replan:
+        if not args.force:
+            say("--replan needs --force")
+            return 1
+        if a.status in ART_PRODUCING or a.status == ART_PUBLISHING:
+            say(f"{a.key} is {a.status}; wait until that run has finished")
+            return 1
+        if not await replan(db, a):
+            say(f"{a.key} has no valid entry in the plan")
+            return 1
     state = await workflow.run_production(db, a, force=args.force)
     if state is None:
         say(f"{a.key} is {a.status}; not produced (use --force to produce again)")
@@ -238,6 +256,11 @@ def parser() -> argparse.ArgumentParser:
     pr = sub.add_parser("produce", parents=[common])
     pr.add_argument("key")
     pr.add_argument("--force", action="store_true", help="produce again from any state")
+    pr.add_argument(
+        "--replan",
+        action="store_true",
+        help="with --force: take the current plan entry and read its sources again",
+    )
     for name in ("propose", "publish", "hold", "unpublish"):
         sub.add_parser(name, parents=[common]).add_argument("key")
     pv = sub.add_parser("preview", parents=[common])

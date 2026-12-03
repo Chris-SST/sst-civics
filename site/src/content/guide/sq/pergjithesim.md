@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Natyralizimi i zakonshëm (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Pyetje të shpeshta mbi shtetësinë zvicerane (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM: Si bëhet dikush zviceran (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM: Natyralizimi i lehtësuar për bashkëshortët (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM: Natyralizimi i lehtësuar për brezin e tretë (në gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Kantoni i Cyrihut: Natyralizimi i zakonshëm (në gjermanisht)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Disa grupe mund të përdorin një procedurë më të thjeshtë, që kalon drejt
 - **Bashkëshortët e shtetasve zviceranë** mund të natyralizohen në mënyrë të lehtësuar sipas disa kushteve. Ata që jetojnë në Zvicër kanë nevojë për pesë vjet qëndrim gjithsej dhe tre vjet martesë.
 - **Brezi i tretë i të huajve** mund të paraqesë kërkesë nëse është lindur në Zvicër, ka ndjekur shkollën këtu për të paktën pesë vjet dhe e paraqet kërkesën para ditëlindjes së 25-të. Kushte të tjera lidhen me prindërit dhe gjyshërit.
 
-Kushtet e plota dhe tarifat janë në faqet e SEM (në gjermanisht): [bashkëshortët](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) dhe [brezi i tretë](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+Kushtet e plota dhe tarifat janë në faqet e SEM (në gjermanisht): [bashkëshortët](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) dhe [brezi i tretë](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## Kujt t'i drejtoheni
 

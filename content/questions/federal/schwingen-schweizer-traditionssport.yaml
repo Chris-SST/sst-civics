@@ -17,7 +17,7 @@ explanation_de: 'Schwingen ist ein Ringkampf zwischen zwei Personen auf einem ru
 sources:
 - url: https://www.aboutswitzerland.eda.admin.ch/de/traditionen
   checked: &id001 2026-11-02
-- url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+- url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   checked: *id001
 glossary:
 - Schwingen

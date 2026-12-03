@@ -11,9 +11,9 @@ sources:
   - title: "Cantão de Zurique: Novo estudo sobre como os municípios de Zurique naturalizam (dezembro de 2025; em alemão)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Naturalização ordinária (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Perguntas frequentes sobre a nacionalidade suíça (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: O teste fide (em alemão)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "Cantão de Zurique: Teste de conhecimentos (em alemão)"

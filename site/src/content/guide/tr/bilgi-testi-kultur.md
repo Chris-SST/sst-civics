@@ -15,7 +15,7 @@ sources:
   - title: "EDA, aboutswitzerland: İsviçre'de kültürel üretim (Almanca)"
     url: https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
   - title: "EDA, aboutswitzerland: Spor ve boş zaman (Almanca)"
-    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   - title: "EDA: İsviçre ve BM (Almanca)"
     url: https://www.eda.admin.ch/de/uno
   - title: "EDA, aboutswitzerland: Sechseläuten, Zürih'in büyük bahar şenliği (Almanca)"

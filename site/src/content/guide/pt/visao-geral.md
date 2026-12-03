@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Naturalização ordinária (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Perguntas frequentes sobre a nacionalidade suíça (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM: Tornar-se suíço (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM: Naturalização facilitada para cônjuges (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM: Naturalização facilitada para a terceira geração (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Cantão de Zurique: Naturalização ordinária (em alemão)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Alguns grupos podem usar um procedimento mais simples, que decorre diretamente a
 - **Os cônjuges de cidadãos suíços** podem ser naturalizados de forma facilitada em certas condições. Quem vive na Suíça precisa de cinco anos de residência no total e três anos de casamento.
 - **A terceira geração de estrangeiros** pode apresentar o pedido se nasceu na Suíça, frequentou a escola aqui durante pelo menos cinco anos e apresenta o pedido antes dos 25 anos. Outras condições dizem respeito aos pais e avós.
 
-As condições completas e as taxas estão nas páginas da SEM (em alemão): [cônjuges](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) e [terceira geração](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+As condições completas e as taxas estão nas páginas da SEM (em alemão): [cônjuges](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) e [terceira geração](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## A quem perguntar
 

@@ -20,7 +20,7 @@ Unsere Seiten erklären das Verfahren und helfen bei der Vorbereitung. Sie sind 
 
 ## So erreichen Sie die Behörden
 
-- Informationen des Bundes zur Einbürgerung: [Staatssekretariat für Migration (SEM)](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html)
+- Informationen des Bundes zur Einbürgerung: [Staatssekretariat für Migration (SEM)](https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer)
 - Kanton Zürich: [Gemeindeamt, Einbürgerung](https://www.zh.ch/de/migration-integration/einbuergerung.html)
 - Ihr Gesuch bearbeitet das Einbürgerungsamt Ihrer Gemeinde; die Kontaktangaben finden Sie auf deren Website.
 

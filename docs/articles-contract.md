@@ -37,7 +37,7 @@ updated: 2026-11-16              # last content change
 checked: 2026-11-14              # date the facts were last checked against the sources
 summary:                         # "In brief" box, 3-5 short sentences
   - "..."
-sources:                         # 2-12 official or authoritative pages that were actually read
+sources:                         # 2-14 official or authoritative pages that were actually read
   - title: "SEM: Facilitated naturalisation"
     url: "https://www.sem.admin.ch/..."
 faq:                             # 3-5 items, plain-text answers (no Markdown)

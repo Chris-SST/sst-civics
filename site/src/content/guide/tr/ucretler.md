@@ -11,9 +11,9 @@ sources:
   - title: "Zürih Kantonu: Zürih komünlerinin vatandaşlığa almayı nasıl yürüttüğüne dair yeni araştırma (Aralık 2025; Almanca)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Olağan vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: İsviçre vatandaşlığı hakkında sık sorulan sorular (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: fide testi (Almanca)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "Zürih Kantonu: Bilgi testi (Almanca)"

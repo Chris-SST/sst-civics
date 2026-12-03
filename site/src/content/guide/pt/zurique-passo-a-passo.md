@@ -19,7 +19,7 @@ sources:
   - title: "Cantão de Zurique: Novo estudo sobre como os municípios de Zurique naturalizam (dezembro de 2025; em alemão)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Naturalização ordinária (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Cantão de Zurique: manual sobre a naturalização, secções 3.4.1 e 3.4.2 (PDF; em alemão)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false

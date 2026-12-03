@@ -11,9 +11,9 @@ sources:
   - title: "Canton de Zurich : Nouvelle étude sur la manière dont les communes zurichoises naturalisent (décembre 2025 ; en allemand)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM : Naturalisation ordinaire (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM : Questions fréquentes sur la nationalité suisse (en allemand)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide : Le test fide (en allemand)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "Canton de Zurich : Test de connaissances (en allemand)"

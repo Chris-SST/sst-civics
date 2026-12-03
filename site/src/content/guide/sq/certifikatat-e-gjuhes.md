@@ -7,11 +7,11 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Gjuha (lista e certifikatave të njohura të gjuhës; gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
+    url: https://www.sem.admin.ch/de/sprachanforderungen
   - title: "SEM: Lista e certifikatave të njohura të gjuhës (PDF, gjermanisht)"
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
   - title: "SEM: Pyetje të shpeshta mbi shtetësinë zvicerane (gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: Testi fide (gjermanisht)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "fide: Dosja fide (gjermanisht)"

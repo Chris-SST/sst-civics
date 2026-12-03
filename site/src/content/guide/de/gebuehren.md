@@ -11,9 +11,9 @@ sources:
   - title: "Kanton Zürich: Neue Studie, so bürgern die Zürcher Gemeinden ein (Dezember 2025)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Ordentliche Einbürgerung"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Häufige Fragen zum Schweizer Bürgerrecht"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: Der fide-Test"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "Kanton Zürich: Grundkenntnistest"

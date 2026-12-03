@@ -19,7 +19,7 @@ sources:
   - title: "Zürih Kantonu: Zürih komünlerinin vatandaşlığa almayı nasıl yürüttüğüne dair yeni araştırma (Aralık 2025; Almanca)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Olağan vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Zürih Kantonu: Vatandaşlığa alma el kitabı, bölüm 3.4.1 ve 3.4.2 (PDF; Almanca)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false

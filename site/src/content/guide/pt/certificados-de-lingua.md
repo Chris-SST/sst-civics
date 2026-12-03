@@ -7,11 +7,11 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Língua (lista de certificados de língua reconhecidos; em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
+    url: https://www.sem.admin.ch/de/sprachanforderungen
   - title: "SEM: Lista de certificados de língua reconhecidos (PDF, em alemão)"
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
   - title: "SEM: Perguntas frequentes sobre a nacionalidade suíça (em alemão)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: O teste fide (em alemão)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "fide: O dossier fide (em alemão)"

@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Olağan vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: İsviçre vatandaşlığı hakkında sık sorulan sorular (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM: İsviçre vatandaşı olmak (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM: Eşler için kolaylaştırılmış vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM: Üçüncü kuşak için kolaylaştırılmış vatandaşlığa alınma (Almanca)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Zürih Kantonu: Olağan vatandaşlığa alınma (Almanca)"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Bazı gruplar, doğrudan Konfederasyon üzerinden yürüyen daha basit bir süre
 - **İsviçre vatandaşlarının eşleri**, belirli koşullarda kolaylaştırılmış biçimde vatandaşlığa alınabilir. İsviçre'de yaşayanların toplam beş yıl ikamet ve üç yıl evlilik süresi olması gerekir.
 - **Yabancıların üçüncü kuşağı**, İsviçre'de doğmuşsa, burada en az beş yıl okula gitmişse ve 25. doğum gününden önce başvuruyorsa başvurabilir. Başka koşullar ana-babayı ve büyükanne ile büyükbabayı ilgilendirir.
 
-Tüm koşullar ve harçlar SEM sayfalarında (Almanca) yer alır: [eşler](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) ve [üçüncü kuşak](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+Tüm koşullar ve harçlar SEM sayfalarında (Almanca) yer alır: [eşler](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) ve [üçüncü kuşak](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## Kime danışmalı
 

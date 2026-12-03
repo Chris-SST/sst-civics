@@ -19,7 +19,7 @@ sources:
   - title: "Cantone di Zurigo: Nuovo studio su come i comuni zurighesi naturalizzano (dicembre 2025; in tedesco)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Naturalizzazione ordinaria (in tedesco)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Cantone di Zurigo: manuale sulla naturalizzazione, sezioni 3.4.1 e 3.4.2 (PDF; in tedesco)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false

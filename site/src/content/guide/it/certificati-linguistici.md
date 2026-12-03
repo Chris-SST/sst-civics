@@ -7,11 +7,11 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Lingua (lista dei certificati linguistici riconosciuti; in tedesco)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
+    url: https://www.sem.admin.ch/de/sprachanforderungen
   - title: "SEM: Lista dei certificati linguistici riconosciuti (PDF, in tedesco)"
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
   - title: "SEM: Domande frequenti sulla cittadinanza svizzera (in tedesco)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "fide: Il test fide (in tedesco)"
     url: https://fide-service.ch/de/sprachnachweise/fide-test
   - title: "fide: Il dossier fide (in tedesco)"

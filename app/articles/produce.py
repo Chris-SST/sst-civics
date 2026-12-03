@@ -180,7 +180,13 @@ class Run:
         }
 
     def sources(self) -> list[dict[str, str]]:
-        return research.excerpts(self.article.sources_read, research.focus_of(self.article.plan))
+        plan = self.article.plan
+        return research.excerpts(
+            self.article.sources_read,
+            research.focus_of(plan),
+            research.ARTICLE_EXCERPT_CHARS,
+            research.reference_patterns(plan),
+        )
 
     def today(self) -> str:
         return self.now.astimezone(ZURICH).date().isoformat()
@@ -508,7 +514,10 @@ async def produce(db: AsyncSession, article: Article, now: datetime) -> str:
             article.revision += 1
             article.proposal_sent_at = None
             article.proposal_revision = None
-        await workflow.mark_needs_attention(db, article, stop.reason, stop.findings, now)
+        reason = stop.reason
+        if missing := research.unreadable(article.sources_read or []):
+            reason += "; plan sources that could not be read: " + ", ".join(missing)
+        await workflow.mark_needs_attention(db, article, reason, stop.findings, now)
         return article.status
     except Exception as exc:  # noqa: BLE001  any other failure stops the run the same way
         log.exception("Article %s: production failed", article.key)

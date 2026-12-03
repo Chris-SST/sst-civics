@@ -15,7 +15,7 @@ explanation_de: Grenzgängerinnen und Grenzgänger haben ihre Arbeitsstelle in d
   in einem anderen Land. Sie brauchen eine Grenzgängerbewilligung und kehren regelmässig, mindestens einmal
   pro Woche, an ihren Wohnort im Ausland zurück. Wer nur zwischen zwei Kantonen pendelt, ist kein Grenzgänger.
 sources:
-- url: https://www.sem.admin.ch/sem/de/home/themen/aufenthalt/eu_efta/ausweis_g_eu_efta.html
+- url: https://www.sem.admin.ch/de/ausweis-g-eu-efta-grenzgaengerbewilligung
   checked: &id001 2026-11-02
 - url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20261101/de/html/fedlex-data-admin-ch-eli-cc-2007-758-20261101-de-html-2.html
   checked: *id001

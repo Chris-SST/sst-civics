@@ -55,7 +55,7 @@ Some groups can use a simpler procedure that runs directly through the Confedera
 - **Spouses of Swiss citizens** can be naturalised in a simplified way under certain conditions. Those living in Switzerland need five years of residence in total and three years of marriage.
 - **The third generation of foreign nationals** can apply if they were born in Switzerland, went to school here for at least five years, and apply before their 25th birthday. Further conditions concern parents and grandparents.
 
-The full conditions and fees are on the SEM pages (in German): [spouses](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) and [third generation](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+The full conditions and fees are on the SEM pages (in German): [spouses](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) and [third generation](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## Who to ask
 
@@ -69,11 +69,11 @@ Many cantons, Zurich among them, check your knowledge of Switzerland with a test
 
 Official sources of this page:
 
-- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
-- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
-- SEM: Becoming Swiss (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
-- SEM: Simplified naturalisation for spouses (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
-- SEM: Simplified naturalisation for the third generation (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/de/ordentliche-einbuergerung
+- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
+- SEM: Becoming Swiss (German): https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
+- SEM: Simplified naturalisation for spouses (German): https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
+- SEM: Simplified naturalisation for the third generation (German): https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
 - Canton of Zurich: Ordinary naturalisation (German): https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 
 ## Page: Naturalisation in the Canton of Zurich, Step by Step
@@ -142,7 +142,7 @@ Official sources of this page:
 - Canton of Zurich: Knowledge test (German): https://www.zh.ch/de/migration-integration/einbuergerung/grundkenntnistest.html
 - Canton of Zurich: Cantonal German test (German): https://www.zh.ch/de/migration-integration/einbuergerung/kantonaler-deutschtest.html
 - Canton of Zurich: New study on how Zurich communes naturalise (December 2025; German): https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
-- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/de/ordentliche-einbuergerung
 - Canton of Zurich: Handbook on naturalisation, sections 3.4.1 and 3.4.2 (PDF; German): https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 
 ## Page: Documents for Naturalisation in Zurich
@@ -266,7 +266,7 @@ Official sources of this page:
 - City of Bülach: Guide to ordinary naturalisation (PDF, German): https://www.buelach.ch/_doc/7014151
 - City of Wädenswil: Ordinary naturalisation (German): https://www.waedenswil.ch/dienstleistungen/20897
 - Otelfingen: Guide to ordinary naturalisation (PDF, German): https://www.otelfingen.ch/public/upload/assets/14088/Leitfaden%20ordentliche%20Einb%C3%BCrgerung%20Otelfingen.pdf?fp=2
-- SEM: FAQ on the list of recognised language certificates (PDF, German): https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/faq-anerkannte-sprachzertifikate.pdf.download.pdf/faq-anerkannte-sprachzertifikate-d.pdf
+- SEM: FAQ on the list of recognised language certificates (PDF, German): https://www.sem.admin.ch/dam/de/sd-web/9AAGvbCU9Ot2/faq-anerkannte-sprachzertifikate.pdf
 
 ## Page: Zurich Citizenship Test (Grundkenntnistest): Format, Topics and Preparation
 
@@ -533,9 +533,9 @@ If you are preparing for the knowledge test in Zurich, the [free questions]({{GU
 
 Official sources of this page:
 
-- SEM: Language (list of recognised language certificates; German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/mein-beitrag/zugewandert/sprache.html
-- SEM: List of recognised language certificates (PDF, German): https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/anerkannte-sprachzertifikate.pdf.download.pdf/anerkannte-sprachzertifikate-d.pdf
-- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+- SEM: Language (list of recognised language certificates; German): https://www.sem.admin.ch/de/sprachanforderungen
+- SEM: List of recognised language certificates (PDF, German): https://www.sem.admin.ch/dam/de/sd-web/bL1EZB8mbC6s/anerkannte-sprachzertifikate-d.pdf
+- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
 - fide: The fide test (German): https://fide-service.ch/de/sprachnachweise/fide-test
 - fide: The fide dossier (German): https://fide-service.ch/de/sprachnachweise/fide-dossier
 - Canton of Zurich: Cantonal German test (German): https://www.zh.ch/de/migration-integration/einbuergerung/kantonaler-deutschtest.html
@@ -594,8 +594,8 @@ Official sources of this page:
 
 - Canton of Zurich: Ordinary naturalisation (fee table; German): https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 - Canton of Zurich: New study on how Zurich communes naturalise (December 2025; German): https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
-- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
-- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/de/ordentliche-einbuergerung
+- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
 - fide: The fide test (German): https://fide-service.ch/de/sprachnachweise/fide-test
 - Canton of Zurich: Knowledge test (German): https://www.zh.ch/de/migration-integration/einbuergerung/grundkenntnistest.html
 
@@ -628,8 +628,8 @@ If your years add up, preparing for the knowledge test is the next job. Try the 
 
 Official sources of this page:
 
-- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
-- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+- SEM: Ordinary naturalisation (German): https://www.sem.admin.ch/de/ordentliche-einbuergerung
+- SEM: Frequently asked questions on Swiss citizenship (German): https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
 - Canton of Zurich: Naturalisation (self-check; German): https://www.zh.ch/de/migration-integration/einbuergerung.html
 
 ## Page: Swiss Citizenship Test Practice: 30 Free Questions
@@ -828,7 +828,7 @@ Official sources of this page:
 - FDFA, aboutswitzerland: Traditions (German): https://www.aboutswitzerland.eda.admin.ch/de/traditionen
 - FDFA, aboutswitzerland: National day and national anthem (German): https://www.aboutswitzerland.eda.admin.ch/de/nationalfeiertag-und-nationalhymne
 - FDFA, aboutswitzerland: Cultural creation in Switzerland (German): https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
-- FDFA, aboutswitzerland: Sport and leisure (German): https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+- FDFA, aboutswitzerland: Sport and leisure (German): https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
 - FDFA: Switzerland and the UN (German): https://www.eda.admin.ch/de/uno
 - FDFA, aboutswitzerland: Sechseläuten, Zurich's spring festival (German): https://www.aboutswitzerland.eda.admin.ch/de/sechselaeuten-das-grosse-zuercher-fruehlingsfest
 - Federal Office of Culture: Basel Fasnacht (German): https://www.bak.admin.ch/de/basler-fasnacht

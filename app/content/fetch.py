@@ -10,6 +10,7 @@ import asyncio
 import io
 import logging
 import re
+from collections.abc import Sequence
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from typing import Any
@@ -233,9 +234,15 @@ async def gather_limited(coros: list[Any], limit: int = 5) -> list[Any]:
 _WORD = re.compile(r"[a-zà-ÿ0-9]{4,}")
 
 
-def excerpt(text: str, focus: str, limit: int) -> str:
-    """At most `limit` characters of `text`: the start of the page and the paragraphs that
-    share the most words with `focus` (the question and its answer), in page order."""
+FIND_CHARS = 1_500  # how much text to take from a passage found by `find` onwards
+_SECTION_NUMBER = re.compile(r"(?<![\d.])\d{1,3}(?:\.\d{1,2})+(?![\d.])|\b\d{3}/\d+\b")
+
+
+def excerpt(text: str, focus: str, limit: int, find: Sequence[re.Pattern[str]] = ()) -> str:
+    """At most `limit` characters of `text`, in page order: the start of the page, the passages
+    that match a pattern of `find` with the text that follows them, and the paragraphs that
+    share the most words with `focus` (the question and its answer). `find` is what works when
+    the focus and the page are in different languages: section numbers and quoted phrases."""
     if len(text) <= limit:
         return text
     words = set(_WORD.findall(focus.lower()))
@@ -253,6 +260,25 @@ def excerpt(text: str, focus: str, limit: int) -> str:
     for i in range(min(5, len(paras))):  # the start: title and first lines
         if size < limit // 4:
             take(i)
+    # Each pattern in turn gets its first match, then its second, so that no pattern uses up
+    # the room. Tables of contents (many section numbers in one passage) are left out.
+    hits = [
+        [
+            i
+            for i, p in enumerate(paras)
+            if pattern.search(p) and len(_SECTION_NUMBER.findall(p)) < 6 and "....." not in p
+        ]
+        for pattern in find
+    ]
+    for rank in range(3):
+        for found in hits:
+            if rank < len(found):
+                taken = 0
+                for i in range(found[rank], len(paras)):
+                    take(i)
+                    taken += len(paras[i])
+                    if taken >= FIND_CHARS:
+                        break
     for i in sorted(range(len(paras)), key=lambda i: -score[i]):  # the best matches
         if score[i] == 0:
             break

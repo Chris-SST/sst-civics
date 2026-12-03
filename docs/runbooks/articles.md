@@ -102,6 +102,7 @@ On the server, prefix each with
 python -m scripts.articles list                    # every article, state, date, cost
 python -m scripts.articles import-plan             # import the plan now
 python -m scripts.articles produce <key> [--force] # produce now (--force: again, any state)
+python -m scripts.articles produce <key> --force --replan  # also take the current plan entry and re-read its sources
 python -m scripts.articles propose <key>           # send the proposal email now
 python -m scripts.articles publish <key>           # publish now and wait for the build
 python -m scripts.articles hold <key>
@@ -158,6 +159,9 @@ Then `hold <key>`, or the next tick may publish it again if it is still due.
 - **needs_attention:** the email gives the reason (fact review findings, unreadable sources, an
   AI error, the cost cap or the monthly budget). Chris can suggest changes or publish anyway
   from the review page; or fix the plan's sources and run `produce <key> --force`.
+  If the reason names plan sources that could not be read, correct their URLs in `plan.yaml`,
+  deploy, and run `produce <key> --force --replan`. If the reviewer cannot find a passage in a
+  long document, add `find` phrases (in the document's language) to that source first.
 - **publish_failed:** the email has the builder's error. Fix the cause, then Publish now on the
   review page or `publish <key>`.
 - A production that dies (worker restart) is picked up again after two hours; after three

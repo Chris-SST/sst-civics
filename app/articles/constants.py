@@ -96,7 +96,7 @@ TITLE_MAX = 90
 DESCRIPTION_MIN, DESCRIPTION_MAX = 70, 160
 SUMMARY_MIN, SUMMARY_MAX = 3, 5
 FAQ_MIN, FAQ_MAX = 3, 5
-SOURCES_MIN, SOURCES_MAX = 2, 12
+SOURCES_MIN, SOURCES_MAX = 2, 14
 RELATED_MAX = 4
 # Word counts of the English body. The contract says "about 900-1,300" (articles) and
 # "1,200-1,800" (canton guides); the check allows some slack on both sides.

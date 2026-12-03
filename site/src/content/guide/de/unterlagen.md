@@ -35,7 +35,7 @@ sources:
   - title: "Otelfingen: Leitfaden ordentliche Einbürgerung (PDF)"
     url: https://www.otelfingen.ch/public/upload/assets/14088/Leitfaden%20ordentliche%20Einb%C3%BCrgerung%20Otelfingen.pdf?fp=2
   - title: "SEM: FAQ zur Liste der anerkannten Sprachzertifikate (PDF)"
-    url: https://www.sem.admin.ch/dam/sem/de/data/integration/themen/sprache/faq-anerkannte-sprachzertifikate.pdf.download.pdf/faq-anerkannte-sprachzertifikate-d.pdf
+    url: https://www.sem.admin.ch/dam/de/sd-web/9AAGvbCU9Ot2/faq-anerkannte-sprachzertifikate.pdf
 draft: false
 cta: free-questions
 ---

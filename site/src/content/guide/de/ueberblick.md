@@ -7,15 +7,15 @@ lastChecked: 2026-10-30
 updated: 2026-10-30
 sources:
   - title: "SEM: Ordentliche Einbürgerung"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "SEM: Häufige Fragen zum Schweizer Bürgerrecht"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/faq.html
+    url: https://www.sem.admin.ch/de/faq-schweizer-buergerrecht
   - title: "SEM: Schweizer werden"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden.html
+    url: https://www.sem.admin.ch/de/wie-werde-ich-schweizerin-oder-schweizer
   - title: "SEM: Erleichterte Einbürgerung von Ehegatten"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html
+    url: https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer
   - title: "SEM: Erleichterte Einbürgerung der dritten Generation"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html
+    url: https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation
   - title: "Kanton Zürich: Ordentliche Einbürgerung"
     url: https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html
 draft: false
@@ -67,7 +67,7 @@ Für einige Gruppen gibt es ein einfacheres Verfahren, das direkt über den Bund
 - **Ehegatten von Schweizerinnen und Schweizern** können unter bestimmten Bedingungen erleichtert eingebürgert werden. Wer in der Schweiz lebt, braucht insgesamt fünf Jahre Aufenthalt und drei Jahre Ehe.
 - **Die dritte Ausländergeneration** kann sich erleichtert einbürgern lassen, wenn sie in der Schweiz geboren ist, mindestens fünf Jahre hier zur Schule ging und das Gesuch vor dem 25. Geburtstag stellt. Weitere Bedingungen betreffen Eltern und Grosseltern.
 
-Alle Bedingungen und die Gebühren finden Sie beim SEM: [Ehegatten](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/verheiratet.html) und [dritte Generation](https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/3-generation.html).
+Alle Bedingungen und die Gebühren finden Sie beim SEM: [Ehegatten](https://www.sem.admin.ch/de/verheiratet-mit-einer-schweizerin-oder-einem-schweizer) und [dritte Generation](https://www.sem.admin.ch/de/auslaenderinnen-und-auslaender-der-dritten-generation).
 
 ## An wen Sie sich wenden können
 

@@ -15,7 +15,7 @@ sources:
   - title: "EDA, aboutswitzerland: Kulturschaffen in der Schweiz"
     url: https://www.aboutswitzerland.eda.admin.ch/de/kulturschaffen-in-der-schweiz
   - title: "EDA, aboutswitzerland: Sport und Freizeit"
-    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeit
+    url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
   - title: "EDA: Die Schweiz und die UNO"
     url: https://www.eda.admin.ch/de/uno
   - title: "EDA, aboutswitzerland: Sechseläuten, das grosse Zürcher Frühlingsfest"

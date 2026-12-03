@@ -19,7 +19,7 @@ sources:
   - title: "Kantoni i Cyrihut: Studim i ri mbi mënyrën si natyralizojnë komunat e Cyrihut (dhjetor 2025; gjermanisht)"
     url: https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2025/12/neue-studie-so-buergern-die-zuercher-gemeinden-ein.html
   - title: "SEM: Natyralizimi i zakonshëm (gjermanisht)"
-    url: https://www.sem.admin.ch/sem/de/home/integration-einbuergerung/schweizer-werden/ordentlich.html
+    url: https://www.sem.admin.ch/de/ordentliche-einbuergerung
   - title: "Kantoni i Cyrihut: manual për natyralizimin, seksionet 3.4.1 dhe 3.4.2 (PDF; gjermanisht)"
     url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/eo_handbuch_einbuergerungen_ab_01.07.2023.pdf
 draft: false
