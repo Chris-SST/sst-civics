@@ -1,6 +1,6 @@
 id: roger-federer-tennisprofi
 lang: en
-source_version: 1
+source_version: 2
 question: For which sport is the Swiss Roger Federer world-famous?
 options:
   a: Ice hockey
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Für welche Sportart ist der Schweizer Roger Federer weltberühmt?
     options_de:
       a: Eishockey

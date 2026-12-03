@@ -1,6 +1,6 @@
 id: beliebteste-vereinssportart-fussball
 lang: tr
-source_version: 2
+source_version: 3
 question: İsviçre'de kulüplerde en çok yapılan spor dalı hangisidir?
 options:
   a: Buz hokeyi
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz am häufigsten in Vereinen betrieben?
     options_de:
       a: Eishockey

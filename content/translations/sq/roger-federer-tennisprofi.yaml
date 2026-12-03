@@ -1,6 +1,6 @@
 id: roger-federer-tennisprofi
 lang: sq
-source_version: 1
+source_version: 2
 question: Për cilin sport është i famshëm në mbarë botën zviceriani Roger Federer?
 options:
   a: Hokej mbi akull
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Für welche Sportart ist der Schweizer Roger Federer auf der ganzen Welt berühmt?
     options_de:
       a: Eishockey

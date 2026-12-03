@@ -1,6 +1,6 @@
 id: beliebteste-vereinssportart-fussball
 lang: fr
-source_version: 2
+source_version: 3
 question: Quel sport est le plus pratiqué dans des clubs en Suisse ?
 options:
   a: Le hockey sur glace
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz am meisten in Vereinen betrieben?
     options_de:
       a: Eishockey

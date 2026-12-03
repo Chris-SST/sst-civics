@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: en
-source_version: 2
+source_version: 3
 question: Which sport do particularly many people do in Switzerland in winter?
 options:
   a: Water polo
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welchen Sport betreiben in der Schweiz im Winter besonders viele Menschen?
     options_de:
       a: Wasserball

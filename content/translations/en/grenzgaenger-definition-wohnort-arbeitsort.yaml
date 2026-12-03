@@ -1,6 +1,6 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
 lang: en
-source_version: 2
+source_version: 3
 question: Who is considered a cross-border commuter in Switzerland?
 options:
   a: A person who works in Switzerland but lives abroad and returns there regularly
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Wer gilt in der Schweiz als Grenzgänger?
     options_de:
       a: Eine Person, die in der Schweiz arbeitet, aber im Ausland wohnt und regelmässig dorthin zurückkehrt

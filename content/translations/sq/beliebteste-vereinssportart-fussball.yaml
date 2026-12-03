@@ -1,6 +1,6 @@
 id: beliebteste-vereinssportart-fussball
 lang: sq
-source_version: 2
+source_version: 3
 question: Cili sport praktikohet më shpesh në klube në Zvicër?
 options:
   a: Hokej në akull
@@ -18,7 +18,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz am häufigsten in Vereinen ausgeübt?
     options_de:
       a: Eishockey

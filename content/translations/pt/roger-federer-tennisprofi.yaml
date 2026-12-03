@@ -1,6 +1,6 @@
 id: roger-federer-tennisprofi
 lang: pt
-source_version: 1
+source_version: 2
 question: Em que modalidade desportiva o suíço Roger Federer é mundialmente famoso?
 options:
   a: Hóquei no gelo
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: In welcher Sportart ist der Schweizer Roger Federer weltweit berühmt?
     options_de:
       a: Eishockey

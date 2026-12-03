@@ -1,6 +1,6 @@
 id: beliebteste-vereinssportart-fussball
 lang: pt
-source_version: 2
+source_version: 3
 question: Qual é o desporto mais praticado em clubes na Suíça?
 options:
   a: Hóquei no gelo
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche ist die am meisten in Vereinen betriebene Sportart in der Schweiz?
     options_de:
       a: Eishockey

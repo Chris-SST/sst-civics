@@ -1,6 +1,6 @@
 id: schwingen-schweizer-traditionssport
 lang: en
-source_version: 2
+source_version: 3
 question: Which traditional sport in Switzerland is a type of wrestling?
 options:
   a: Hornussen
@@ -20,7 +20,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche traditionelle Sportart in der Schweiz ist eine Form des Ringkampfs?
     options_de:
       a: Hornussen

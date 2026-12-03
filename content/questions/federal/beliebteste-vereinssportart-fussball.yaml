@@ -1,5 +1,5 @@
 id: beliebteste-vereinssportart-fussball
-version: 2
+version: 3
 scope: federal
 canton: null
 topic: bund.kultur.feiertage_brauchtum
@@ -15,11 +15,11 @@ explanation_de: Fussball ist in der Schweiz die beliebteste Sportart in Vereinen
   von Spielen statt.
 sources:
 - url: https://www.aboutswitzerland.eda.admin.ch/de/nationalsportarten
-  checked: &id001 2026-11-02
+  checked: 2026-11-02
 - url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/gkt/broschuere_einbuergerung_grundkenntnistest.pdf
   checked: 2026-11-02
 - url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
-  checked: *id001
+  checked: 2026-12-03
 glossary:
 - Verein
 - Fussball
@@ -33,7 +33,7 @@ checks:
     agrees: true
     model: claude-sonnet-5-5
     at: 2026-11-02
-    version: 2
+    version: 3
     reasoning: Fussball hat mit dem Schweizerischen Fussballverband und über 250'000 Lizenzierten die
       meisten Mitglieder in Vereinen, wobei Turnen als Sammelkategorie ausserhalb der Auswahl liegt.
   source:
@@ -43,9 +43,9 @@ checks:
       Die Seiten sagen aber nicht ausdrücklich, dass Fussball in Vereinen am meisten betrieben wird. Die
       Zahlen der Erklärung (300 000 Mitglieder, über 1300 Vereine) stammen aus zwei verschiedenen Quellen,
       und Quelle 3 nennt 270 000 Lizenzierte.
-    at: *id001
+    at: 2026-11-02
     model: claude-sonnet-5-5
-    version: 2
+    version: 3
   panel:
     verdict: approve
     reviews:
@@ -77,9 +77,9 @@ checks:
         «Der Schweizerische Fussballverband ist mit rund 300 000 Mitgliedern der mitgliederstärkste Sportverband
         der Schweiz.»'
     round: 2
-    at: &id002 2026-11-02
-    version: 2
+    at: 2026-11-02
+    version: 3
 review:
   action: ai_panel
   note: Approved by the AI review panel
-  at: *id002
+  at: 2026-11-02

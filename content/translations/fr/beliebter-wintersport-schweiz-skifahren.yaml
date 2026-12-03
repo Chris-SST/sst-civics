@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: fr
-source_version: 2
+source_version: 3
 question: Quel sport est pratiqué par un nombre particulièrement élevé de personnes en Suisse en hiver
   ?
 options:
@@ -21,7 +21,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz im Winter von besonders vielen Menschen ausgeübt?
     options_de:
       a: Wasserball

@@ -1,6 +1,6 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
 lang: pt
-source_version: 2
+source_version: 3
 question: Quem é considerado trabalhador transfronteiriço (Grenzgängerin ou Grenzgänger) na Suíça?
 options:
   a: Uma pessoa que trabalha na Suíça, mas tem o seu domicílio no estrangeiro e regressa regularmente
@@ -21,7 +21,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Wer gilt in der Schweiz als Grenzgängerin oder Grenzgänger?
     options_de:
       a: Eine Person, die in der Schweiz arbeitet, aber ihren Wohnsitz im Ausland hat und regelmässig

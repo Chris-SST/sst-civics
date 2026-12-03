@@ -1,5 +1,5 @@
 id: roger-federer-tennisprofi
-version: 1
+version: 2
 scope: federal
 canton: null
 topic: bund.kultur.feiertage_brauchtum
@@ -15,7 +15,7 @@ explanation_de: Roger Federer ist ein berühmter Schweizer Tennisprofi. Er gewan
   die Schweiz international bekannte Persönlichkeiten hat.
 sources:
 - url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
-  checked: &id001 2026-11-02
+  checked: 2026-12-03
 glossary:
 - Tennis
 status: approved
@@ -28,7 +28,7 @@ checks:
     agrees: true
     model: claude-sonnet-5-5
     at: 2026-11-02
-    version: 1
+    version: 2
     reasoning: Roger Federer ist ein Schweizer Tennisspieler, der mit zahlreichen Grand-Slam-Titeln weltberühmt
       wurde.
   source:
@@ -36,9 +36,9 @@ checks:
     note: Quelle 1 nennt Roger Federer, ehemaligen Tennisspieler, als international bekanntesten Schweizer
       Sportler mit 20 Grand-Slam-Titeln und 103 Turniersiegen, einen der erfolgreichsten Sportler der
       Welt. Das stützt Antwort und Erklärung.
-    at: *id001
+    at: 2026-11-02
     model: claude-sonnet-5-5
-    version: 1
+    version: 2
   panel:
     verdict: approve
     reviews:
@@ -67,9 +67,9 @@ checks:
         ist allgemein und hilft kaum beim Verstehen; er könnte weggelassen oder durch die Zahl der Grand-Slam-Titel
         (20) ersetzt werden.'
     round: 1
-    at: &id002 2026-11-02
-    version: 1
+    at: 2026-11-02
+    version: 2
 review:
   action: ai_panel
   note: Approved by the AI review panel
-  at: *id002
+  at: 2026-11-02

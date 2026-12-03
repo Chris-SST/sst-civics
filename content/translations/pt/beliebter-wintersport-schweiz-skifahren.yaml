@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: pt
-source_version: 2
+source_version: 3
 question: Que desporto é praticado por muitas pessoas na Suíça, em especial no inverno?
 options:
   a: Pólo aquático
@@ -22,7 +22,7 @@ checks:
       Bedeutung.'
     model: claude-sonnet-5-5
     at: 2026-11-02
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz von vielen Menschen ausgeübt, besonders im Winter?
     options_de:
       a: Wasserball

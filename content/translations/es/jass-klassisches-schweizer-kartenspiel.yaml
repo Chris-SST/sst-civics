@@ -1,6 +1,6 @@
 id: jass-klassisches-schweizer-kartenspiel
 lang: es
-source_version: 1
+source_version: 2
 question: ¿Qué juego de cartas se considera en Suiza el juego de cartas autóctono clásico?
 options:
   a: Bridge
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Welches Kartenspiel gilt in der Schweiz als das klassische einheimische Kartenspiel?
     options_de:
       a: Bridge

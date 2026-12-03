@@ -1,6 +1,6 @@
 id: roger-federer-tennisprofi
 lang: es
-source_version: 1
+source_version: 2
 question: ¿Por qué deporte es mundialmente famoso el suizo Roger Federer?
 options:
   a: Hockey sobre hielo
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Für welche Sportart ist der Schweizer Roger Federer weltweit berühmt?
     options_de:
       a: Eishockey

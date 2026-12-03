@@ -1,6 +1,6 @@
 id: jass-klassisches-schweizer-kartenspiel
 lang: fr
-source_version: 1
+source_version: 2
 question: Quel jeu de cartes est considéré en Suisse comme le jeu de cartes traditionnel du pays ?
 options:
   a: Le bridge
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Welches Kartenspiel gilt in der Schweiz als das traditionelle Kartenspiel des Landes?
     options_de:
       a: Das Bridge

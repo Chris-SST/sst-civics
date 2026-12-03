@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: tr
-source_version: 2
+source_version: 3
 question: İsviçre'de kışın özellikle çok sayıda insan hangi sporu yapar?
 options:
   a: Sutopu
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welchen Sport betreiben in der Schweiz im Winter besonders viele Menschen?
     options_de:
       a: Wasserball

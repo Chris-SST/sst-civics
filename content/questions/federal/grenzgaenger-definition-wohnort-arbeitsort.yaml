@@ -1,5 +1,5 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
-version: 2
+version: 3
 scope: federal
 canton: null
 topic: bund.sozial.wirtschaft_arbeit
@@ -16,9 +16,9 @@ explanation_de: Grenzgängerinnen und Grenzgänger haben ihre Arbeitsstelle in d
   pro Woche, an ihren Wohnort im Ausland zurück. Wer nur zwischen zwei Kantonen pendelt, ist kein Grenzgänger.
 sources:
 - url: https://www.sem.admin.ch/de/ausweis-g-eu-efta-grenzgaengerbewilligung
-  checked: &id001 2026-11-02
+  checked: 2026-12-03
 - url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20261101/de/html/fedlex-data-admin-ch-eli-cc-2007-758-20261101-de-html-2.html
-  checked: *id001
+  checked: 2026-11-02
 - url: https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/migration-integration/einbuergerung/gkt/broschuere_einbuergerung_grundkenntnistest.pdf
   checked: 2026-11-02
 glossary:
@@ -33,7 +33,7 @@ checks:
     agrees: true
     model: claude-sonnet-5-5
     at: 2026-11-02
-    version: 2
+    version: 3
     reasoning: Als Grenzgängerin oder Grenzgänger gilt eine Person, die in der Schweiz arbeitet, ihren
       Wohnsitz aber im Ausland hat und regelmässig, in der Regel täglich oder wöchentlich, dorthin zurückkehrt.
   source:
@@ -43,9 +43,9 @@ checks:
       Wohnort zurückkehren. Quelle 2 (AIG) sagt, dass Personen mit Grenzgängerbewilligung mindestens einmal
       wöchentlich an ihren Wohnort im Ausland zurückkehren müssen. Damit sind Antwort a und die Erklärung
       gestützt.
-    at: *id001
+    at: 2026-11-02
     model: claude-sonnet-5-5
-    version: 2
+    version: 3
   panel:
     verdict: approve
     reviews:
@@ -72,9 +72,9 @@ checks:
         unter drei Monaten gilt aber das Online-Meldeverfahren. Vorschlag: «brauchen in der Regel eine
         Grenzgängerbewilligung».'
     round: 2
-    at: &id002 2026-11-02
-    version: 2
+    at: 2026-11-02
+    version: 3
 review:
   action: ai_panel
   note: Approved by the AI review panel
-  at: *id002
+  at: 2026-11-02

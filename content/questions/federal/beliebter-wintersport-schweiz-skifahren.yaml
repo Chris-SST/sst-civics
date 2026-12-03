@@ -1,5 +1,5 @@
 id: beliebter-wintersport-schweiz-skifahren
-version: 2
+version: 3
 scope: federal
 canton: null
 topic: bund.kultur.feiertage_brauchtum
@@ -15,7 +15,7 @@ explanation_de: Skifahren ist in der Schweiz im Winter sehr beliebt, und viele M
   Rudern und Beachvolleyball sind dagegen Sportarten, die man vor allem im Sommer oder im Wasser betreibt.
 sources:
 - url: https://www.aboutswitzerland.eda.admin.ch/de/sport-und-freizeitaktivitaeten
-  checked: &id001 2026-11-02
+  checked: 2026-12-03
 glossary:
 - Skifahren
 status: approved
@@ -28,7 +28,7 @@ checks:
     agrees: true
     model: claude-sonnet-5-5
     at: 2026-11-02
-    version: 2
+    version: 3
     reasoning: Skifahren ist in der Schweiz die klassische und sehr verbreitete Wintersportart, während
       Wasserball, Rudern und Beachvolleyball typische Sommer- bzw. Wassersportarten sind.
   source:
@@ -36,9 +36,9 @@ checks:
     note: Quelle 1 nennt Skifahren einen eigentlichen Nationalsport, der in den Wintermonaten unzählige
       Skibegeisterte auf die Pisten lockt. Die Aussagen zu Skilagern und zu den Sommer- bzw. Wassersportarten
       stehen nicht auf der Seite, sind aber für die richtige Antwort nicht entscheidend.
-    at: *id001
+    at: 2026-11-02
     model: claude-sonnet-5-5
-    version: 2
+    version: 3
   panel:
     verdict: approve
     reviews:
@@ -69,9 +69,9 @@ checks:
       - 'Klein: «besonders viele Menschen» ist etwas vage; besser wäre «Welche Sportart ist in der Schweiz
         im Winter weit verbreitet?».'
     round: 2
-    at: &id002 2026-11-02
-    version: 2
+    at: 2026-11-02
+    version: 3
 review:
   action: ai_panel
   note: Approved by the AI review panel
-  at: *id002
+  at: 2026-11-02

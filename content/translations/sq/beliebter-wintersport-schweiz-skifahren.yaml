@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: sq
-source_version: 2
+source_version: 3
 question: Cilën sport e praktikojnë veçanërisht shumë njerëz në Zvicër gjatë dimrit?
 options:
   a: Vaterpolo
@@ -21,7 +21,7 @@ checks:
       eine andere Sportart.'
     model: claude-sonnet-5-5
     at: 2026-11-02
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart betreiben in der Schweiz im Winter besonders viele Menschen?
     options_de:
       a: Wasserball

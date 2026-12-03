@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: it
-source_version: 2
+source_version: 3
 question: Quale sport praticano in inverno moltissime persone in Svizzera?
 options:
   a: Pallanuoto
@@ -20,7 +20,7 @@ checks:
       Antworten und übrige Aussagen stimmen überein
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart betreiben im Winter sehr viele Menschen in der Schweiz?
     options_de:
       a: Wasserball

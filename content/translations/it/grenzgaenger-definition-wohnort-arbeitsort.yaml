@@ -1,6 +1,6 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
 lang: it
-source_version: 2
+source_version: 3
 question: Chi è considerato frontaliere o frontaliera in Svizzera?
 options:
   a: Una persona che lavora in Svizzera, ma ha il proprio domicilio all'estero e vi fa ritorno regolarmente
@@ -20,7 +20,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Wer gilt in der Schweiz als Grenzgänger oder Grenzgängerin?
     options_de:
       a: Eine Person, die in der Schweiz arbeitet, aber ihren Wohnsitz im Ausland hat und regelmässig

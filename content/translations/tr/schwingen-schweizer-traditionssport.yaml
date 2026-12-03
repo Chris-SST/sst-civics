@@ -1,6 +1,6 @@
 id: schwingen-schweizer-traditionssport
 lang: tr
-source_version: 2
+source_version: 3
 question: İsviçre'de geleneksel sporlardan hangisi bir tür güreştir?
 options:
   a: Hornussen
@@ -20,7 +20,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche der traditionellen Sportarten in der Schweiz ist eine Art des Ringens?
     options_de:
       a: Hornussen

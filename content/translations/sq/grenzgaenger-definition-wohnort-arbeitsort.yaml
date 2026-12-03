@@ -1,6 +1,6 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
 lang: sq
-source_version: 2
+source_version: 3
 question: Kush konsiderohet në Zvicër punëtor kufitar (Grenzgänger)?
 options:
   a: Një person që punon në Zvicër, por ka vendbanimin jashtë vendit dhe kthehet rregullisht atje
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Wer gilt in der Schweiz als Grenzgänger?
     options_de:
       a: Eine Person, die in der Schweiz arbeitet, aber ihren Wohnsitz im Ausland hat und regelmässig

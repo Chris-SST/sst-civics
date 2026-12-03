@@ -1,6 +1,6 @@
 id: beliebter-wintersport-schweiz-skifahren
 lang: es
-source_version: 2
+source_version: 3
 question: ¿Qué deporte practican especialmente muchas personas en Suiza en invierno?
 options:
   a: Waterpolo
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welchen Sport betreiben in der Schweiz im Winter besonders viele Menschen?
     options_de:
       a: Wasserball

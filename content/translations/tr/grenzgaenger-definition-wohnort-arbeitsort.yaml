@@ -1,6 +1,6 @@
 id: grenzgaenger-definition-wohnort-arbeitsort
 lang: tr
-source_version: 2
+source_version: 3
 question: İsviçre'de kimler sınır işçisi (Grenzgänger) olarak kabul edilir?
 options:
   a: İsviçre'de çalışan, ancak ikametgâhı yurt dışında olan ve düzenli olarak oraya dönen kişi
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Wer gilt in der Schweiz als Grenzgänger?
     options_de:
       a: Eine Person, die in der Schweiz arbeitet, aber ihren Wohnsitz im Ausland hat und regelmässig

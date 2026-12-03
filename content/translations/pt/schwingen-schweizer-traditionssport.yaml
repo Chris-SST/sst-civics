@@ -1,6 +1,6 @@
 id: schwingen-schweizer-traditionssport
 lang: pt
-source_version: 2
+source_version: 3
 question: Qual desporto tradicional na Suíça é uma espécie de luta livre?
 options:
   a: Hornussen
@@ -21,7 +21,7 @@ checks:
       «Ringkampf» wird zu «Kampf», und «keine Ringkämpfe» wird zu «keine Kämpfe», was die Bedeutung verändert.'
     model: claude-sonnet-5-5
     at: 2026-11-02
-    source_version: 2
+    source_version: 3
     question_de: Welcher traditionelle Sport in der Schweiz ist eine Art Freistilringen?
     options_de:
       a: Hornussen

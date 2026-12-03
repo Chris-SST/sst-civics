@@ -1,6 +1,6 @@
 id: schwingen-schweizer-traditionssport
 lang: fr
-source_version: 2
+source_version: 3
 question: Quel sport traditionnel en Suisse est une sorte de lutte ?
 options:
   a: Hornussen
@@ -21,7 +21,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welcher traditionelle Sport in der Schweiz ist eine Art Ringkampf?
     options_de:
       a: Hornussen

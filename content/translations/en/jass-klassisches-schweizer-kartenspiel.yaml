@@ -1,6 +1,6 @@
 id: jass-klassisches-schweizer-kartenspiel
 lang: en
-source_version: 1
+source_version: 2
 question: Which card game is regarded in Switzerland as the classic native card game?
 options:
   a: Bridge
@@ -18,7 +18,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Welches Kartenspiel gilt in der Schweiz als das klassische einheimische Kartenspiel?
     options_de:
       a: Bridge

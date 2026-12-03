@@ -1,6 +1,6 @@
 id: roger-federer-tennisprofi
 lang: tr
-source_version: 1
+source_version: 2
 question: İsviçreli Roger Federer hangi spor dalıyla dünyaca ünlüdür?
 options:
   a: Buz hokeyi
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 1
+    source_version: 2
     question_de: Mit welcher Sportart ist der Schweizer Roger Federer weltberühmt?
     options_de:
       a: Eishockey

@@ -1,6 +1,6 @@
 id: beliebteste-vereinssportart-fussball
 lang: it
-source_version: 2
+source_version: 3
 question: Quale sport viene praticato più spesso in Svizzera all'interno di società sportive?
 options:
   a: Hockey su ghiaccio
@@ -19,7 +19,7 @@ checks:
     reason: gleiche Bedeutung
     model: claude-sonnet-5-5
     at: *id001
-    source_version: 2
+    source_version: 3
     question_de: Welche Sportart wird in der Schweiz am häufigsten in Sportvereinen ausgeübt?
     options_de:
       a: Eishockey
