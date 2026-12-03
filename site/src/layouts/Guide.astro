@@ -26,7 +26,7 @@ interface Props {
 const { lang, title, description, alternates, path, headings, lastChecked, sources, cta, relatedArticles = [], politicsLink } = Astro.props;
 ---
 <Base lang={lang} title={title} description={description} alternates={alternates} path={path}>
-  <ArticleLayout lang={lang} title={title} headings={headings} lastChecked={lastChecked}>
+  <ArticleLayout lang={lang} title={title} headings={headings} lastChecked={lastChecked} topCta>
     <slot />
     <Fragment slot="after">
       <SourcesBlock lang={lang} sources={sources} lastChecked={lastChecked} />

@@ -80,6 +80,8 @@ export interface ChecklistStrings {
 
 export interface More {
   navArticles: string;
+  /** The line near the top of guide pages and articles (CtaLine). */
+  topCta: { text: string; button: string };
   cards: Record<"glossary" | "eligibility" | "checklist", { title: string; text: string }>;
   tags: Record<"glossary" | "eligibility" | "checklist", string>;
   articles: {
@@ -97,6 +99,8 @@ export interface More {
     toArticles: string;
     categories: Record<"eligibility" | "cantons" | "test" | "process" | "after", string>;
     byline: string;
+    /** Who runs Viapunt; links to the About page. */
+    bylineOperator: string;
     published: string;
     updated: string;
     checked: string;
@@ -167,6 +171,7 @@ export interface More {
 
 const en: More = {
   navArticles: "Articles",
+  topCta: { text: "Preparing for the knowledge test?", button: "Try 30 free questions" },
   cards: {
     glossary: { title: "Glossary", text: "German words from letters, forms and the test, explained in your language." },
     eligibility: { title: "Eligibility check", text: "Answer a few questions and see which route may fit you. Runs in your browser." },
@@ -193,7 +198,8 @@ const en: More = {
       process: "The procedure",
       after: "After naturalisation",
     },
-    byline: "By the Viapunt team",
+    byline: "By the Viapunt team, a service of",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Published",
     updated: "Updated",
     checked: "Facts checked on {date}",
@@ -373,6 +379,7 @@ const en: More = {
 
 const de: More = {
   navArticles: "Ratgeber",
+  topCta: { text: "Sie bereiten sich auf den Test vor?", button: "30 Fragen gratis testen" },
   cards: {
     glossary: { title: "Glossar", text: "Deutsche Wörter aus Briefen, Formularen und dem Test, in Ihrer Sprache erklärt." },
     eligibility: { title: "Einbürgerungs-Check", text: "Beantworten Sie ein paar Fragen und sehen Sie, welcher Weg passen könnte. Läuft im Browser." },
@@ -399,7 +406,8 @@ const de: More = {
       process: "Das Verfahren",
       after: "Nach der Einbürgerung",
     },
-    byline: "Vom Viapunt-Team",
+    byline: "Vom Viapunt-Team, einem Dienst der",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Veröffentlicht",
     updated: "Aktualisiert",
     checked: "Fakten geprüft am {date}",
@@ -579,6 +587,7 @@ const de: More = {
 
 const fr: More = {
   navArticles: "Articles",
+  topCta: { text: "Vous préparez le test de connaissances ?", button: "Essayer 30 questions gratuites" },
   cards: {
     glossary: { title: "Glossaire", text: "Des mots allemands des lettres, des formulaires et du test, expliqués dans votre langue." },
     eligibility: { title: "Vérification des conditions", text: "Répondez à quelques questions et voyez quelle voie peut vous convenir. Fonctionne dans votre navigateur." },
@@ -605,7 +614,8 @@ const fr: More = {
       process: "La procédure",
       after: "Après la naturalisation",
     },
-    byline: "Par l'équipe Viapunt",
+    byline: "Par l'équipe Viapunt, un service de",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Publié le",
     updated: "Mis à jour le",
     checked: "Faits vérifiés le {date}",
@@ -785,6 +795,7 @@ const fr: More = {
 
 const it: More = {
   navArticles: "Articoli",
+  topCta: { text: "Si prepara al test di conoscenze?", button: "Provare 30 domande gratuite" },
   cards: {
     glossary: { title: "Glossario", text: "Parole tedesche di lettere, moduli e test, spiegate nella tua lingua." },
     eligibility: { title: "Verifica dei requisiti", text: "Rispondi ad alcune domande e scopri quale via può fare per te. Funziona nel browser." },
@@ -811,7 +822,8 @@ const it: More = {
       process: "La procedura",
       after: "Dopo la naturalizzazione",
     },
-    byline: "A cura del team Viapunt",
+    byline: "A cura del team Viapunt, un servizio di",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Pubblicato il",
     updated: "Aggiornato il",
     checked: "Fatti verificati il {date}",
@@ -991,6 +1003,7 @@ const it: More = {
 
 const pt: More = {
   navArticles: "Artigos",
+  topCta: { text: "Está a preparar-se para o teste?", button: "Experimentar 30 perguntas gratuitas" },
   cards: {
     glossary: { title: "Glossário", text: "Palavras alemãs de cartas, formulários e do teste, explicadas na sua língua." },
     eligibility: { title: "Verificação de requisitos", text: "Responda a algumas perguntas e veja que via pode servir. Funciona no seu navegador." },
@@ -1017,7 +1030,8 @@ const pt: More = {
       process: "O procedimento",
       after: "Depois da naturalização",
     },
-    byline: "Pela equipa Viapunt",
+    byline: "Pela equipa Viapunt, um serviço da",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Publicado em",
     updated: "Atualizado em",
     checked: "Factos verificados em {date}",
@@ -1197,6 +1211,7 @@ const pt: More = {
 
 const es: More = {
   navArticles: "Artículos",
+  topCta: { text: "¿Se prepara para el examen?", button: "Probar 30 preguntas gratis" },
   cards: {
     glossary: { title: "Glosario", text: "Palabras alemanas de cartas, formularios y del examen, explicadas en tu idioma." },
     eligibility: { title: "Comprobación de requisitos", text: "Responde a unas preguntas y mira qué vía puede encajar. Funciona en tu navegador." },
@@ -1223,7 +1238,8 @@ const es: More = {
       process: "El procedimiento",
       after: "Después de la naturalización",
     },
-    byline: "Por el equipo de Viapunt",
+    byline: "Por el equipo de Viapunt, un servicio de",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Publicado el",
     updated: "Actualizado el",
     checked: "Datos comprobados el {date}",
@@ -1403,6 +1419,7 @@ const es: More = {
 
 const sq: More = {
   navArticles: "Artikuj",
+  topCta: { text: "Po përgatiteni për testin?", button: "Provoni 30 pyetje falas" },
   cards: {
     glossary: { title: "Fjalori", text: "Fjalë gjermane nga letrat, formularët dhe testi, të shpjeguara në gjuhën tuaj." },
     eligibility: { title: "Kontrolli i kushteve", text: "Përgjigjuni disa pyetjeve dhe shihni cila rrugë mund t'ju përshtatet. Funksionon në shfletuesin tuaj." },
@@ -1429,7 +1446,8 @@ const sq: More = {
       process: "Procedura",
       after: "Pas natyralizimit",
     },
-    byline: "Nga ekipi i Viapunt",
+    byline: "Nga ekipi i Viapunt, një shërbim i",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Publikuar më",
     updated: "Përditësuar më",
     checked: "Faktet u kontrolluan më {date}",
@@ -1609,6 +1627,7 @@ const sq: More = {
 
 const tr: More = {
   navArticles: "Makaleler",
+  topCta: { text: "Teste mi hazırlanıyorsunuz?", button: "30 ücretsiz soruyu deneyin" },
   cards: {
     glossary: { title: "Sözlük", text: "Mektuplarda, formlarda ve testte karşılaşılan Almanca sözcükler, kendi dilinizde açıklanır." },
     eligibility: { title: "Koşul kontrolü", text: "Birkaç soruyu yanıtlayın, hangi yolun size uygun olabileceğini görün. Tarayıcınızda çalışır." },
@@ -1635,7 +1654,8 @@ const tr: More = {
       process: "Süreç",
       after: "Vatandaşlıktan sonra",
     },
-    byline: "Viapunt ekibinden",
+    byline: "Viapunt ekibinden. Hizmet sağlayıcı:",
+    bylineOperator: "Swiss Science Tutors GmbH",
     published: "Yayımlanma",
     updated: "Güncelleme",
     checked: "Bilgiler {date} tarihinde kontrol edildi",

@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Crie a sua conta",
-    "intro": "Crie a sua própria conta para estudar para o teste de conhecimentos para a naturalização. As contas destinam-se a pessoas com 16 anos ou mais.",
-    "terms": "Aceito as",
     "submit": "Criar conta",
     "haveAccount": "Já tem uma conta? Inicie sessão",
     "checkEmailTitle": "Verifique o seu e-mail",
     "checkEmailBody": "Enviámos uma ligação de confirmação para {{email}}. Abra-a no prazo de 24 horas para ativar a sua conta.",
-    "ageConfirm": "Tenho 16 anos ou mais",
     "cantonHint": "O cantão onde vai fazer o teste. Pode alterá-lo mais tarde.",
     "studyLanguageHint": "A língua em que quer, em primeiro lugar, compreender as perguntas e as respostas.",
     "interfaceLanguageHint": "A língua dos menus e botões. Quando falta uma tradução, é mostrado inglês.",
     "withPassword": "Defina também uma palavra-passe (opcional)",
     "passwordOptionalHint": "Sem palavra-passe, inicia sessão com uma ligação que lhe enviamos por e-mail. Pode adicionar ou remover uma palavra-passe mais tarde, na sua conta.",
     "checkEmailSignIn": "A ligação também inicia a sua sessão.",
-    "cantonRest": "Não vive no cantão de Zurique? Escolha «Resto da Suíça»."
+    "cantonRest": "Não vive no cantão de Zurique? Escolha «Resto da Suíça».",
+    "benefits": "Com uma conta gratuita, faz um simulacro completo em alemão, guarda o seu progresso e pode usar o chat de ajuda. Não precisa de cartão.",
+    "consent": "Tenho 16 anos ou mais e aceito os seguintes documentos:",
+    "more": "Mais definições: língua, cantão, palavra-passe",
+    "moreNoCanton": "Mais definições: língua, palavra-passe"
   },
   "fields": {
     "email": "Endereço de e-mail",
@@ -722,9 +723,13 @@
     "signup": "Criar uma conta gratuita",
     "doneTitle": "Muito bem, eram as 30",
     "doneScore": "Acertou {{score}} de {{total}}.",
-    "doneText": "Com uma conta gratuita guarda o progresso, faz um simulacro completo em alemão e pode usar o chat de ajuda. O Viapunt Pass abre todas as perguntas.",
+    "doneText": "Com uma conta gratuita, faz um simulacro completo em alemão, guarda o seu progresso a partir de agora e pode usar o chat de ajuda. Não precisa de cartão.",
     "again": "Recomeçar",
-    "none": "As perguntas de prática para este cantão estão a caminho."
+    "none": "As perguntas de prática para este cantão estão a caminho.",
+    "introGerman": "Sem conta. Cada pergunta aparece em alemão, como no teste.",
+    "weakTitle": "Temas a praticar a seguir",
+    "weakCount": "({{n}} erradas)",
+    "mockTitle": "Próximo passo: um simulacro gratuito"
   },
   "passBar": {
     "cta": "Comprar o passe · {{price}}",

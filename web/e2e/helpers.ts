@@ -66,8 +66,7 @@ export async function linkFromEmail(email: string, seen = 0): Promise<string> {
 export async function signUpAndVerify(page: Page, email: string): Promise<void> {
   await page.goto("/signup");
   await page.getByLabel("Email address").fill(email);
-  await page.getByLabel("I am 16 or older").check();
-  await page.getByLabel(/I accept the/).check();
+  await page.getByLabel(/I am 16 or older and accept/).check();
   await page.getByRole("button", { name: "Create account" }).click();
   await expect(page.getByRole("heading", { name: "Check your email" })).toBeVisible();
   await page.goto(await linkFromEmail(email));

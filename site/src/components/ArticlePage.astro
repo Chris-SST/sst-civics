@@ -13,6 +13,7 @@ import ArticleLayout from "./ArticleLayout.astro";
 import ArticleList from "./ArticleList.astro";
 import FaqAccordion from "./FaqAccordion.astro";
 import GuideCta from "./GuideCta.astro";
+import CtaLine from "./CtaLine.astro";
 
 interface Props {
   entry: ArticleEntry;
@@ -64,6 +65,7 @@ for (const key of d.related) {
 }
 
 const english = alternates.find((a) => a.lang === "en");
+const aboutHref = resolveHref(index, "about", lang) ?? pathFor(lang, "home");
 const segment = ARTICLE_SEGMENTS[d.kind][lang];
 const indexPath = politics ? politicsPath(lang, d.canton as string) : `/${lang}/${segment}/`;
 const faqItems = d.faq.map((f: { q: string; a: string }) => ({ question: f.q, text: f.a }));
@@ -124,7 +126,7 @@ const jsonLd = {
       </p>
     )}
     <div class="art-meta">
-      <p class="art-byline">{m.byline}</p>
+      <p class="art-byline">{m.byline} <a href={aboutHref}>{m.bylineOperator}</a></p>
       <p class="cv-meta">
         {m.published}: <time datetime={isoDate(d.published)}>{longDate(d.published, lang)}</time>
         {" · "}{m.updated}: <time datetime={isoDate(d.updated)}>{longDate(d.updated, lang)}</time>
@@ -153,6 +155,7 @@ const jsonLd = {
       <h2 id="brief-h">{m.inBrief}</h2>
       <ul>{d.summary.map((s: string) => <li>{s}</li>)}</ul>
     </aside>
+    <CtaLine lang={lang} />
     <Content />
     {politics && <p class="pol-neutral">{pm.neutral}</p>}
     <Fragment slot="after">

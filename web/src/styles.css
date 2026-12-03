@@ -2340,6 +2340,22 @@ a.topic-row:hover {
   font-size: var(--fs-h2);
   font-weight: 800;
 }
+.try-weak {
+  margin: 0 0 var(--space-4);
+  padding-inline-start: 1.2em;
+}
+.try-account {
+  margin: var(--space-4) 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+.signup-more summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  display: list-item;
+  padding: 10px 0;
+}
 
 /* --- Viapunt Pass bar (free practice, Learn, Practise for free learners) ------------------- */
 

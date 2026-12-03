@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Créer votre compte",
-    "intro": "Créez votre propre compte pour préparer le test de connaissances pour la naturalisation. Les comptes sont réservés aux personnes de 16 ans et plus.",
-    "terms": "J'accepte les",
     "submit": "Créer un compte",
     "haveAccount": "Déjà un compte ? Se connecter",
     "checkEmailTitle": "Consultez vos e-mails",
     "checkEmailBody": "Nous avons envoyé un lien de confirmation à {{email}}. Ouvrez-le dans les 24 heures pour activer votre compte.",
-    "ageConfirm": "J'ai 16 ans ou plus",
     "cantonHint": "Le canton où vous passerez le test. Vous pourrez le modifier plus tard.",
     "studyLanguageHint": "La langue dans laquelle vous voulez d'abord comprendre les questions et les réponses.",
     "interfaceLanguageHint": "La langue des menus et des boutons. Lorsqu'une traduction manque, l'anglais est affiché.",
     "withPassword": "Définir aussi un mot de passe (facultatif)",
     "passwordOptionalHint": "Sans mot de passe, vous vous connectez avec un lien que nous vous envoyons par e-mail. Vous pourrez ajouter ou supprimer un mot de passe plus tard dans votre compte.",
     "checkEmailSignIn": "Ce lien vous connecte également.",
-    "cantonRest": "Vous n'habitez pas dans le canton de Zurich ? Choisissez « Reste de la Suisse »."
+    "cantonRest": "Vous n'habitez pas dans le canton de Zurich ? Choisissez « Reste de la Suisse ».",
+    "benefits": "Avec un compte gratuit, vous passez un examen blanc complet en allemand, vos progrès sont enregistrés et vous pouvez utiliser le chat d'aide. Aucune carte n'est nécessaire.",
+    "consent": "J'ai 16 ans ou plus et j'accepte les documents suivants :",
+    "more": "Autres réglages : langue, canton, mot de passe",
+    "moreNoCanton": "Autres réglages : langue, mot de passe"
   },
   "fields": {
     "email": "Adresse e-mail",
@@ -722,9 +723,13 @@
     "signup": "Créer un compte gratuit",
     "doneTitle": "Bravo, c'étaient les 30",
     "doneScore": "Vous avez {{score}} réponses justes sur {{total}}.",
-    "doneText": "Avec un compte gratuit, vous gardez vos progrès, passez un examen blanc complet en allemand et pouvez poser vos questions au chat d'aide. Le Viapunt Pass ouvre toutes les questions.",
+    "doneText": "Avec un compte gratuit, vous passez un examen blanc complet en allemand, vos progrès sont enregistrés dès maintenant et vous pouvez utiliser le chat d'aide. Aucune carte n'est nécessaire.",
     "again": "Recommencer",
-    "none": "Les questions d'entraînement pour ce canton arrivent bientôt."
+    "none": "Les questions d'entraînement pour ce canton arrivent bientôt.",
+    "introGerman": "Sans compte. Chaque question est affichée en allemand, comme au test.",
+    "weakTitle": "Thèmes à travailler ensuite",
+    "weakCount": "({{n}} fausses)",
+    "mockTitle": "Étape suivante : un examen blanc gratuit"
   },
   "passBar": {
     "cta": "Acheter le pass · {{price}}",

@@ -5,7 +5,9 @@ import { get } from "../api";
 import ErrorText from "../components/ErrorText";
 import PassBar from "../components/PassBar";
 import QuestionCard from "../components/QuestionCard";
+import SignupForm from "../components/SignupForm";
 import type { AnswerOut, StudyQuestion } from "../study";
+import { useAuth } from "../auth";
 import { track } from "../analytics";
 
 /** Free practice without an account: the 30 sample questions of Zurich or of the rest of
@@ -32,6 +34,24 @@ interface Saved {
   canton?: string;
   index: number;
   score: number;
+  /** Topic codes of the questions answered wrongly, for the result page. */
+  missed?: string[];
+}
+
+/** The Viapunt Pass bar appears once a visitor has answered this many questions: before that it
+ * only covers the answers on a phone. */
+const PASS_BAR_AFTER = 10;
+const WEAK_TOPICS = 3;
+
+/** The topics with the most wrong answers, worst first. */
+function weakTopics(missed: string[], questions: StudyQuestion[]): { code: string; name: string; wrong: number }[] {
+  const counts = new Map<string, number>();
+  for (const code of missed) counts.set(code, (counts.get(code) ?? 0) + 1);
+  return [...counts]
+    .map(([code, wrong]) => ({ code, wrong, name: questions.find((q) => q.topic_code === code)?.topic_name ?? "" }))
+    .filter((x) => x.name)
+    .sort((a, b) => b.wrong - a.wrong)
+    .slice(0, WEAK_TOPICS);
 }
 
 const KEY = "viapunt.try";
@@ -88,6 +108,7 @@ function check(q: StudyQuestion, given: string): AnswerOut {
 
 export default function Try() {
   const { t, i18n } = useTranslation();
+  const { me } = useAuth();
   const lang = i18n.language.slice(0, 2);
   const [params, setParams] = useSearchParams();
   const canton = asCanton(params.get("canton"));
@@ -125,6 +146,7 @@ export default function Try() {
   const total = data?.questions.length ?? 0;
   const done = data !== null && state.index >= total;
   const q = data && !done ? data.questions[state.index] : null;
+  const weak = data && done ? weakTopics(state.missed ?? [], data.questions) : [];
 
   return (
     <div className="try-page">
@@ -136,7 +158,7 @@ export default function Try() {
           </button>
         ))}
       </div>
-      <p>{t("try.intro", { language: t(`languages.${lang}`) })}</p>
+      <p>{lang === "de" ? t("try.introGerman") : t("try.intro", { language: t(`languages.${lang}`) })}</p>
       {error ? <ErrorText error={error} /> : null}
       {!data && !error && <p className="muted">{t("common.working")}</p>}
       {data && total === 0 && <p className="muted">{t("try.none")}</p>}
@@ -157,6 +179,7 @@ export default function Try() {
               if (state.index === 0) track("try-start", { canton });
               if (state.index + 1 === total) track("try-finish", { canton, score: state.score + (r.correct ? 1 : 0) });
               if (r.correct) update({ ...state, score: state.score + 1 });
+              else update({ ...state, missed: [...(state.missed ?? []), q.topic_code] });
             }}
           >
             <button
@@ -171,7 +194,7 @@ export default function Try() {
               {state.index + 1 < total ? t("try.next") : t("try.finish")}
             </button>
           </QuestionCard>
-          {answered && (
+          {answered && !me && (
             <p className="small try-nudge">
               {t("try.nudge")} <Link to={signup}>{t("try.signup")}</Link>
             </p>
@@ -183,18 +206,31 @@ export default function Try() {
         <section className="card try-done">
           <h2>{t("try.doneTitle")}</h2>
           <p className="try-score">{t("try.doneScore", { score: state.score, total })}</p>
-          <p>{t("try.doneText")}</p>
-          <div className="actions">
-            <Link to={signup} className="btn btn-primary">
-              {t("try.signup")}
-            </Link>
-            <button type="button" className="btn btn-secondary" onClick={() => update({ lang, canton, index: 0, score: 0 })}>
-              {t("try.again")}
-            </button>
-          </div>
+          {weak.length > 0 && (
+            <>
+              <h3>{t("try.weakTitle")}</h3>
+              <ul className="try-weak">
+                {weak.map((w) => (
+                  <li key={w.code}>
+                    <b>{w.name}</b> <span className="muted">{t("try.weakCount", { n: w.wrong })}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {!me && (
+            <div className="try-account">
+              <h3>{t("try.mockTitle")}</h3>
+              <p>{t("try.doneText")}</p>
+              <SignupForm key={canton} canton={canton} submitLabel={t("try.signup")} from="try" />
+            </div>
+          )}
+          <button type="button" className="btn btn-secondary" onClick={() => update({ lang, canton, index: 0, score: 0 })}>
+            {t("try.again")}
+          </button>
         </section>
       )}
-      <PassBar canton={canton} />
+      {(done || state.index + (answered ? 1 : 0) >= PASS_BAR_AFTER) && <PassBar canton={canton} />}
     </div>
   );
 }

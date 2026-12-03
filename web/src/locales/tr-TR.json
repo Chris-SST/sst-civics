@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Hesabınızı oluşturun",
-    "intro": "Vatandaşlık bilgi sınavına hazırlanmak için kendi hesabınızı oluşturun. Hesaplar 16 yaş ve üzerindeki kişiler içindir.",
-    "terms": "Şunları kabul ediyorum:",
     "submit": "Hesap oluştur",
     "haveAccount": "Zaten hesabınız var mı? Giriş yapın",
     "checkEmailTitle": "E-postanızı kontrol edin",
     "checkEmailBody": "{{email}} adresine bir onay bağlantısı gönderdik. Hesabınızı etkinleştirmek için bağlantıyı 24 saat içinde açın.",
-    "ageConfirm": "16 yaşında veya daha büyüğüm",
     "cantonHint": "Sınava gireceğiniz kanton. Daha sonra değiştirebilirsiniz.",
     "studyLanguageHint": "Soruları ve yanıtları öncelikle hangi dilde anlamak istiyorsunuz.",
     "interfaceLanguageHint": "Menülerin ve düğmelerin dili. Çevirisi olmayan yerlerde İngilizce gösterilir.",
     "withPassword": "Ayrıca bir parola belirleyin (isteğe bağlı)",
     "passwordOptionalHint": "Parola olmadan, size e-postayla gönderdiğimiz bir bağlantıyla giriş yaparsınız. Parolayı daha sonra hesabınızdan ekleyebilir veya kaldırabilirsiniz.",
     "checkEmailSignIn": "Bağlantı aynı zamanda oturumunuzu da açar.",
-    "cantonRest": "Zürih kantonunda yaşamıyor musunuz? «İsviçre'nin geri kalanı»nı seçin."
+    "cantonRest": "Zürih kantonunda yaşamıyor musunuz? «İsviçre'nin geri kalanı»nı seçin.",
+    "benefits": "Ücretsiz bir hesapla Almanca tam bir deneme sınavı yapar, ilerlemenizi kaydeder ve yardım sohbetini kullanabilirsiniz. Kart gerekmez.",
+    "consent": "16 yaşında veya daha büyüğüm ve şu belgeleri kabul ediyorum:",
+    "more": "Diğer ayarlar: dil, kanton, şifre",
+    "moreNoCanton": "Diğer ayarlar: dil, şifre"
   },
   "fields": {
     "email": "E-posta adresi",
@@ -722,9 +723,13 @@
     "signup": "Ücretsiz hesap oluştur",
     "doneTitle": "Tebrikler, 30 sorunun hepsi buydu",
     "doneScore": "{{total}} sorudan {{score}} tanesini doğru yanıtladınız.",
-    "doneText": "Ücretsiz bir hesapla ilerlemenizi saklar, Almanca tam bir deneme sınavı yapar ve yardım sohbetine soru sorabilirsiniz. Viapunt Pass tüm soruları açar.",
+    "doneText": "Ücretsiz bir hesapla Almanca tam bir deneme sınavı yapar, ilerlemenizi bundan sonra kaydeder ve yardım sohbetini kullanabilirsiniz. Kart gerekmez.",
     "again": "Baştan başla",
-    "none": "Bu kanton için pratik soruları hazırlanıyor."
+    "none": "Bu kanton için pratik soruları hazırlanıyor.",
+    "introGerman": "Hesap gerekmez. Her soru, testteki gibi Almanca gösterilir.",
+    "weakTitle": "Şimdi çalışılacak konular",
+    "weakCount": "({{n}} yanlış)",
+    "mockTitle": "Sonraki adım: ücretsiz bir deneme sınavı"
   },
   "passBar": {
     "cta": "Pass'i satın al · {{price}}",

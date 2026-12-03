@@ -1,0 +1,14 @@
+---
+// One slim line near the top of a guide page or article: the route to the free questions for
+// readers who do not scroll to the end. The card at the end (GuideCta) stays.
+import { APP_URL } from "astro:env/server";
+import { more } from "../i18n/more";
+interface Props { lang: string }
+const { lang } = Astro.props;
+const copy = more(lang).topCta;
+const href = `${APP_URL.replace(/\/+$/, "")}/try?lang=${encodeURIComponent(lang)}`;
+---
+<p class="cv-ctaline">
+  <span>{copy.text}</span>
+  <a href={href} data-umami-event="cta-try" data-umami-event-from="top">{copy.button} →</a>
+</p>

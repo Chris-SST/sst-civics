@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Create your account",
-    "intro": "Create your own account to study for the citizenship knowledge test. Accounts are for people aged 16 and over.",
-    "terms": "I accept the",
     "submit": "Create account",
     "haveAccount": "Already have an account? Log in",
     "checkEmailTitle": "Check your email",
     "checkEmailBody": "We sent a confirmation link to {{email}}. Open it within 24 hours to activate your account.",
-    "ageConfirm": "I am 16 or older",
     "cantonHint": "The canton where you will take the test. You can change it later.",
     "studyLanguageHint": "The language you want to understand the questions and answers in first.",
     "interfaceLanguageHint": "The language of menus and buttons. Where a translation is missing, English is shown.",
     "withPassword": "Also set a password (optional)",
     "passwordOptionalHint": "Without a password you sign in with a link we email you. You can add or remove a password later in your account.",
     "checkEmailSignIn": "The link also signs you in.",
-    "cantonRest": "Living outside Zurich? Choose \"Rest of Switzerland\"."
+    "cantonRest": "Living outside Zurich? Choose \"Rest of Switzerland\".",
+    "benefits": "A free account gives you one full mock test in German, saves your progress and opens the help chat. You do not need a card.",
+    "consent": "I am 16 or older and accept the",
+    "more": "More settings: language, canton, password",
+    "moreNoCanton": "More settings: language, password"
   },
   "fields": {
     "email": "Email address",
@@ -722,9 +723,13 @@
     "signup": "Create a free account",
     "doneTitle": "Well done, that was all 30",
     "doneScore": "You got {{score}} of {{total}} right.",
-    "doneText": "With a free account you keep your progress, take a full mock test in German and can ask the help chat. The Viapunt Pass opens all questions.",
+    "doneText": "A free account gives you a full mock test in German, saves your progress from now on and opens the help chat. You do not need a card.",
     "again": "Start again",
-    "none": "The practice questions for this canton are on their way."
+    "none": "The practice questions for this canton are on their way.",
+    "introGerman": "No account needed. Each question is shown in German, as in the test.",
+    "weakTitle": "Topics to practise next",
+    "weakCount": "({{n}} wrong)",
+    "mockTitle": "Next step: take a free mock test"
   },
   "passBar": {
     "cta": "Get the pass · {{price}}",

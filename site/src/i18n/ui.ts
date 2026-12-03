@@ -288,7 +288,7 @@ const de: Ui = {
   langLabel: "Sprache",
   mainNav: "Hauptnavigation",
   footerNav: "Ratgeber",
-  navGuides: "Ratgeber",
+  navGuides: "Leitfaden",
   navFree: "Gratis üben",
   navFaq: "FAQ",
   navStart: "Gratis starten",

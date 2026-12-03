@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Konto erstellen",
-    "intro": "Erstellen Sie Ihr eigenes Konto, um sich auf den Einbürgerungstest vorzubereiten. Konten sind für Personen ab 16 Jahren.",
-    "terms": "Ich akzeptiere die",
     "submit": "Konto erstellen",
     "haveAccount": "Schon ein Konto? Anmelden",
     "checkEmailTitle": "Prüfen Sie Ihre E-Mails",
     "checkEmailBody": "Wir haben einen Bestätigungslink an {{email}} gesendet. Öffnen Sie ihn innerhalb von 24 Stunden, um Ihr Konto zu aktivieren.",
-    "ageConfirm": "Ich bin 16 Jahre alt oder älter",
     "cantonHint": "Der Kanton, in dem Sie den Test ablegen. Sie können ihn später ändern.",
     "studyLanguageHint": "Die Sprache, in der Sie die Fragen und Antworten zuerst verstehen möchten.",
     "interfaceLanguageHint": "Die Sprache von Menüs und Schaltflächen. Wo eine Übersetzung fehlt, wird Englisch angezeigt.",
     "withPassword": "Zusätzlich ein Passwort festlegen (freiwillig)",
     "passwordOptionalHint": "Ohne Passwort melden Sie sich mit einem Link an, den wir Ihnen per E-Mail senden. Sie können später in Ihrem Konto ein Passwort hinzufügen oder entfernen.",
     "checkEmailSignIn": "Mit dem Link sind Sie zugleich angemeldet.",
-    "cantonRest": "Sie wohnen nicht im Kanton Zürich? Wählen Sie «Übrige Schweiz»."
+    "cantonRest": "Sie wohnen nicht im Kanton Zürich? Wählen Sie «Übrige Schweiz».",
+    "benefits": "Mit einem kostenlosen Konto machen Sie einen ganzen Probetest auf Deutsch, speichern Ihren Fortschritt und können den Hilfe-Chat fragen. Sie brauchen keine Karte.",
+    "consent": "Ich bin 16 Jahre alt oder älter und akzeptiere die",
+    "more": "Weitere Einstellungen: Sprache, Kanton, Passwort",
+    "moreNoCanton": "Weitere Einstellungen: Sprache, Passwort"
   },
   "fields": {
     "email": "E-Mail-Adresse",
@@ -722,9 +723,13 @@
     "signup": "Kostenloses Konto erstellen",
     "doneTitle": "Geschafft, das waren alle 30",
     "doneScore": "Sie haben {{score}} von {{total}} richtig beantwortet.",
-    "doneText": "Mit einem kostenlosen Konto behalten Sie Ihren Fortschritt, machen einen ganzen Probetest auf Deutsch und können den Hilfe-Chat fragen. Der Viapunt Pass öffnet alle Fragen.",
+    "doneText": "Mit einem kostenlosen Konto machen Sie einen ganzen Probetest auf Deutsch, speichern ab jetzt Ihren Fortschritt und können den Hilfe-Chat fragen. Sie brauchen keine Karte.",
     "again": "Neu beginnen",
-    "none": "Die Übungsfragen für diesen Kanton sind in Vorbereitung."
+    "none": "Die Übungsfragen für diesen Kanton sind in Vorbereitung.",
+    "introGerman": "Ohne Konto. Jede Frage steht auf Deutsch, wie im Test.",
+    "weakTitle": "Diese Themen als Nächstes üben",
+    "weakCount": "({{n}} falsch)",
+    "mockTitle": "Nächster Schritt: ein kostenloser Probetest"
   },
   "passBar": {
     "cta": "Pass kaufen · {{price}}",

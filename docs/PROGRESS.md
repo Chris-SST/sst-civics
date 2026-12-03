@@ -39,6 +39,8 @@ Done and next, per phase checklist in PLAN.md. Updated 30 October 2026.
 
 ## Next
 
+**3 December 2026, evening:** the four stalled articles passed (three publish on 4 December, the Zurich test plan on 7 December). Sign-up and guide-site improvements (D-076) deployed.
+
 **3 December 2026:** the AI key of staging and production had stopped working (401 from 3 December); replaced the same day and both stacks restarted. Source reading fixed (D-075), not deployed yet. After the deploy: `produce <key> --force --replan` for `canton-ag`, `dual-citizenship` (with Chris's suggestion of 19 November), `years-counted`, then `zurich-test-four-weeks`.
 
 **7 November 2026:** articles pipeline, canton guides, glossary, eligibility check, Zurich checklist and server-side site builder built (D-073). First proposal email due Sunday 15 November, first article Monday 16 November. Outreach list and drafts in `docs/outreach.md` (nothing sent).

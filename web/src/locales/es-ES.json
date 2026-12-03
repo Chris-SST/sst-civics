@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Cree su cuenta",
-    "intro": "Cree su propia cuenta para estudiar para el examen de conocimientos para la naturalización. Las cuentas son para personas de 16 años o más.",
-    "terms": "Acepto las",
     "submit": "Crear cuenta",
     "haveAccount": "¿Ya tiene una cuenta? Inicie sesión",
     "checkEmailTitle": "Revise su correo electrónico",
     "checkEmailBody": "Hemos enviado un enlace de confirmación a {{email}}. Ábralo en un plazo de 24 horas para activar su cuenta.",
-    "ageConfirm": "Tengo 16 años o más",
     "cantonHint": "El cantón en el que hará el examen. Podrá cambiarlo más adelante.",
     "studyLanguageHint": "El idioma en el que quiere entender primero las preguntas y las respuestas.",
     "interfaceLanguageHint": "El idioma de los menús y botones. Donde falte una traducción, se mostrará el inglés.",
     "withPassword": "Establezca también una contraseña (opcional)",
     "passwordOptionalHint": "Sin contraseña, accede con un enlace que le enviamos por correo electrónico. Más adelante podrá añadir o quitar una contraseña en su cuenta.",
     "checkEmailSignIn": "El enlace también inicia su sesión.",
-    "cantonRest": "¿No vive en el cantón de Zúrich? Elija «Resto de Suiza»."
+    "cantonRest": "¿No vive en el cantón de Zúrich? Elija «Resto de Suiza».",
+    "benefits": "Con una cuenta gratuita hace un simulacro completo en alemán, guarda su progreso y puede usar el chat de ayuda. No necesita tarjeta.",
+    "consent": "Tengo 16 años o más y acepto los siguientes documentos:",
+    "more": "Más ajustes: idioma, cantón, contraseña",
+    "moreNoCanton": "Más ajustes: idioma, contraseña"
   },
   "fields": {
     "email": "Correo electrónico",
@@ -722,9 +723,13 @@
     "signup": "Crear una cuenta gratuita",
     "doneTitle": "Muy bien, eran las 30",
     "doneScore": "Ha acertado {{score}} de {{total}}.",
-    "doneText": "Con una cuenta gratuita conserva su progreso, hace un simulacro completo en alemán y puede usar el chat de ayuda. El Viapunt Pass abre todas las preguntas.",
+    "doneText": "Con una cuenta gratuita hace un simulacro completo en alemán, guarda su progreso desde ahora y puede usar el chat de ayuda. No necesita tarjeta.",
     "again": "Empezar de nuevo",
-    "none": "Las preguntas de práctica para este cantón están en preparación."
+    "none": "Las preguntas de práctica para este cantón están en preparación.",
+    "introGerman": "Sin cuenta. Cada pregunta aparece en alemán, como en el examen.",
+    "weakTitle": "Temas para practicar ahora",
+    "weakCount": "({{n}} incorrectas)",
+    "mockTitle": "Siguiente paso: un simulacro gratuito"
   },
   "passBar": {
     "cta": "Comprar el pase · {{price}}",

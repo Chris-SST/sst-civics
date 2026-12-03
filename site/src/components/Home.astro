@@ -179,7 +179,7 @@ const jsonLd = {
 </section>
 
 {latest.length > 0 && (
-  <section class="wrap h-section" id="articles" aria-labelledby="latest-h" style="padding-top:0;padding-bottom:24px">
+  <section class="wrap h-section" id="articles" aria-labelledby="latest-h" style="padding-top:32px;padding-bottom:24px">
     <div class="h-section__head">
       <h2 id="latest-h">{mo.articles.latest}</h2>
       <p><a href={pathFor(lang, "articles")}>{mo.articles.all} →</a></p>
@@ -189,7 +189,7 @@ const jsonLd = {
 )}
 
 {hasZhPolitics && (
-  <p class="wrap art-politics-link" style="padding-bottom:8px"><a href={zhPoliticsHref}>{mo.politics.latestZh} →</a></p>
+  <div class="wrap"><p class="art-politics-link" style="padding-bottom:8px"><a href={zhPoliticsHref}>{mo.politics.latestZh} →</a></p></div>
 )}
 
 <section class="wrap" style="padding-top:40px;padding-bottom:40px" aria-labelledby="langs-h">

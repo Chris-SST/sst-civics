@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Krijoni llogarinë tuaj",
-    "intro": "Krijoni llogarinë tuaj për t'u përgatitur për testin e njohurive për shtetësinë. Llogaritë janë për persona 16 vjeç e lart.",
-    "terms": "Pranoj",
     "submit": "Krijo llogari",
     "haveAccount": "Keni tashmë një llogari? Hyni",
     "checkEmailTitle": "Kontrolloni emailin tuaj",
     "checkEmailBody": "Dërguam një lidhje konfirmimi te {{email}}. Hapeni brenda 24 orëve për të aktivizuar llogarinë tuaj.",
-    "ageConfirm": "Jam 16 vjeç ose më i madh",
     "cantonHint": "Kantoni ku do ta jepni testin. Mund ta ndryshoni më vonë.",
     "studyLanguageHint": "Gjuha në të cilën dëshironi t'i kuptoni fillimisht pyetjet dhe përgjigjet.",
     "interfaceLanguageHint": "Gjuha e menyve dhe e butonave. Kur mungon një përkthim, shfaqet anglishtja.",
     "withPassword": "Caktoni edhe një fjalëkalim (opsionale)",
     "passwordOptionalHint": "Pa fjalëkalim, hyni me një lidhje që ju dërgojmë me email. Mund ta shtoni ose ta hiqni fjalëkalimin më vonë te llogaria juaj.",
     "checkEmailSignIn": "Lidhja ju bën edhe hyrjen në llogari.",
-    "cantonRest": "Nuk jetoni në kantonin e Cyrihut? Zgjidhni «Pjesa tjetër e Zvicrës»."
+    "cantonRest": "Nuk jetoni në kantonin e Cyrihut? Zgjidhni «Pjesa tjetër e Zvicrës».",
+    "benefits": "Me një llogari falas bëni një test provë të plotë në gjermanisht, ruani përparimin tuaj dhe mund të përdorni bisedën e ndihmës. Nuk ju duhet kartë.",
+    "consent": "Jam 16 vjeç ose më i madh dhe pranoj dokumentet e mëposhtme:",
+    "more": "Cilësime të tjera: gjuha, kantoni, fjalëkalimi",
+    "moreNoCanton": "Cilësime të tjera: gjuha, fjalëkalimi"
   },
   "fields": {
     "email": "Adresa e emailit",
@@ -722,9 +723,13 @@
     "signup": "Krijoni një llogari falas",
     "doneTitle": "Shumë mirë, ishin të 30-at",
     "doneScore": "Iu përgjigjët saktë {{score}} nga {{total}}.",
-    "doneText": "Me një llogari falas ruani përparimin, bëni një test provë të plotë në gjermanisht dhe mund të pyesni bisedën e ndihmës. Viapunt Pass hap të gjitha pyetjet.",
+    "doneText": "Me një llogari falas bëni një test provë të plotë në gjermanisht, ruani përparimin tuaj që tani dhe mund të përdorni bisedën e ndihmës. Nuk ju duhet kartë.",
     "again": "Filloni nga e para",
-    "none": "Pyetjet e praktikës për këtë kanton janë në përgatitje."
+    "none": "Pyetjet e praktikës për këtë kanton janë në përgatitje.",
+    "introGerman": "Pa llogari. Çdo pyetje shfaqet në gjermanisht, si në test.",
+    "weakTitle": "Temat për t'u ushtruar tani",
+    "weakCount": "({{n}} gabim)",
+    "mockTitle": "Hapi tjetër: një test provë falas"
   },
   "passBar": {
     "cta": "Blini pasin · {{price}}",

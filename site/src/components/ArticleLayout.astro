@@ -1,14 +1,19 @@
 ---
-// 68ch measure with a sticky table of contents built from the h2 headings (no script).
+// 68ch measure with a sticky table of contents built from the h2 headings (no script). On
+// narrow screens the contents are a closed disclosure below the title instead, so that the
+// title comes first.
 import { ui } from "../i18n/ui";
 import { isoDate, longDate } from "../i18n/fmt";
+import CtaLine from "./CtaLine.astro";
 interface Props {
   lang: string;
   title: string;
   headings: { depth: number; slug: string; text: string }[];
   lastChecked?: Date;
+  /** The line with the free questions below the title (guide pages). */
+  topCta?: boolean;
 }
-const { lang, title, headings, lastChecked } = Astro.props;
+const { lang, title, headings, lastChecked, topCta = false } = Astro.props;
 const t = ui(lang);
 const toc = headings.filter((h) => h.depth === 2);
 ---
@@ -27,6 +32,15 @@ const toc = headings.filter((h) => h.depth === 2);
       {lastChecked && (
         <p class="cv-meta">{t.lastChecked}: <time datetime={isoDate(lastChecked)}>{longDate(lastChecked, lang === "de" ? "de" : "en")}</time></p>
       )}
+      {toc.length > 0 && (
+        <details class="cv-toc-m">
+          <summary>{t.toc}</summary>
+          <ol>
+            {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          </ol>
+        </details>
+      )}
+      {topCta && <CtaLine lang={lang} />}
       <slot />
     </article>
     <slot name="after" />

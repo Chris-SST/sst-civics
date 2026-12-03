@@ -127,20 +127,21 @@
   },
   "signup": {
     "title": "Crei il Suo account",
-    "intro": "Crei il Suo account personale per prepararsi al test di conoscenza per la naturalizzazione. Gli account sono riservati a persone dai 16 anni in su.",
-    "terms": "Accetto",
     "submit": "Crea account",
     "haveAccount": "Ha già un account? Acceda",
     "checkEmailTitle": "Controlli la Sua e-mail",
     "checkEmailBody": "Abbiamo inviato un link di conferma a {{email}}. Lo apra entro 24 ore per attivare il Suo account.",
-    "ageConfirm": "Ho almeno 16 anni",
     "cantonHint": "Il cantone in cui sosterrà il test. Potrà modificarlo in seguito.",
     "studyLanguageHint": "La lingua in cui desidera comprendere dapprima le domande e le risposte.",
     "interfaceLanguageHint": "La lingua di menu e pulsanti. Dove manca una traduzione, viene mostrato l'inglese.",
     "withPassword": "Imposti anche una password (facoltativo)",
     "passwordOptionalHint": "Senza password accede con un link che Le inviamo per e-mail. Potrà aggiungere o rimuovere una password in seguito nel Suo account.",
     "checkEmailSignIn": "Il link Le consente anche di accedere.",
-    "cantonRest": "Non abita nel Cantone di Zurigo? Scelga «Resto della Svizzera»."
+    "cantonRest": "Non abita nel Cantone di Zurigo? Scelga «Resto della Svizzera».",
+    "benefits": "Con un account gratuito fa una simulazione d'esame completa in tedesco, salva i suoi progressi e può usare la chat di aiuto. Non serve una carta.",
+    "consent": "Ho almeno 16 anni e accetto i documenti seguenti:",
+    "more": "Altre impostazioni: lingua, cantone, password",
+    "moreNoCanton": "Altre impostazioni: lingua, password"
   },
   "fields": {
     "email": "Indirizzo e-mail",
@@ -722,9 +723,13 @@
     "signup": "Creare un account gratuito",
     "doneTitle": "Fatto, erano tutte e 30",
     "doneScore": "Ha risposto correttamente a {{score}} domande su {{total}}.",
-    "doneText": "Con un account gratuito conserva i progressi, fa una simulazione d'esame completa in tedesco e può usare la chat di aiuto. Il Viapunt Pass apre tutte le domande.",
+    "doneText": "Con un account gratuito fa una simulazione d'esame completa in tedesco, salva i suoi progressi da adesso e può usare la chat di aiuto. Non serve una carta.",
     "again": "Ricominciare",
-    "none": "Le domande di pratica per questo Cantone sono in preparazione."
+    "none": "Le domande di pratica per questo Cantone sono in preparazione.",
+    "introGerman": "Senza account. Ogni domanda è mostrata in tedesco, come nel test.",
+    "weakTitle": "Temi da esercitare ora",
+    "weakCount": "({{n}} sbagliate)",
+    "mockTitle": "Prossimo passo: una simulazione d'esame gratuita"
   },
   "passBar": {
     "cta": "Acquistare il pass · {{price}}",

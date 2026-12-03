@@ -73,9 +73,7 @@ test("sign-up and one practise answer work with the keyboard alone", async ({ pa
 
   await tabTo(page, page.getByLabel("Email address"));
   await page.keyboard.type(email);
-  await tabTo(page, page.getByLabel("I am 16 or older"));
-  await page.keyboard.press("Space");
-  await tabTo(page, page.getByLabel(/I accept the/));
+  await tabTo(page, page.getByLabel(/I am 16 or older and accept/));
   await page.keyboard.press("Space");
   await tabTo(page, page.getByRole("button", { name: "Create account" }));
   await page.keyboard.press("Enter");
